@@ -28,3 +28,15 @@
 - [ ] Full mobile/reduced-motion/hardware WebGL regression and performance audit
 - [x] First immersive release deployed and live gate/basement/stage/scale/map interactions verified
 - [x] GLB parsing and bounds normalization verified on a non-Titan synthetic test fixture
+
+## Manga × anime redesign (approved)
+- [x] Record user-approved twelve decisions in MANGA_REDESIGN.md.
+- [x] First monochrome/crimson UI pass; preserve gate and original prologue.
+- [x] Chapter reading-room controls and approved-page manifest intake; preserve chapter progress.
+- [x] Group non-Eren timelines without deleting detailed stages.
+- [x] Canon-correct basement drawer interaction and dedicated manga area.
+- [x] Opt-in environmental and interaction effects; no music.
+- [x] Toon material path and approved Titan illustration intake.
+- [ ] Obtain redistribution-cleared manga pages, official character imagery and models; render and verify in context.
+- [ ] More deep exploration, original editorial analysis, manga/anime scene alignment, family-tree and history expansion.
+- [ ] Review feature branch in preview and approve production release.

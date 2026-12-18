@@ -9,3 +9,6 @@ Original WebP landscapes total less than 700 KiB. Fonts are bundled locally. No 
 
 ## Build
 npm ci; npm run typecheck; node scripts/validate-content.mjs; npm run build. Serve dist with SPA fallback. Vercel Hobby preferred; no paid infrastructure. Each deploy is a static application.
+
+## Manga redesign increment
+`manga.ts` renders registers of authorized page images by known chapter ID (via cleared-assets.json), plus a chapter record/publisher path where no approved pages are present. The existing media-index search, filter and progress remain independent. `sound.ts` hosts one shared opt-in, non-musical procedural ambience/effects system; it suspends while the document is hidden. Grouped timeline records preserve detail below the main tabs. The basement desk drawer and manga zone are separate, with chapter access filtered by the same spoiler setting. The model chamber remains lazy-loaded and supports manga-style lighting/materials when actual approved models arrive.

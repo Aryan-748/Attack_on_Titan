@@ -1,6 +1,7 @@
 import {gsap} from 'gsap'
 import {ScrollTrigger} from 'gsap/ScrollTrigger'
 import {scrollTo} from './scroll'
+import {bindSound} from './sound'
 gsap.registerPlugin(ScrollTrigger)
 export const reduced=matchMedia('(prefers-reduced-motion:reduce)')
 export function film(level:number){
@@ -71,8 +72,6 @@ export function film(level:number){
  }
  update();draw(0)
  let st=reduced.matches?null:ScrollTrigger.create({trigger:'.track',start:'top top',end:'bottom bottom',onUpdate:s=>{p=s.progress*n;update()}})
- let ac:AudioContext|undefined
- $('#audio').onclick=async()=>{if(!ac){ac=new AudioContext();[55,82.41,110.25,164.81].forEach((hz,j)=>{let osc=ac!.createOscillator(),gain=ac!.createGain();osc.frequency.value=hz;gain.gain.setTargetAtTime(.045/(1+j),ac!.currentTime,.8);gain.gain.setValueAtTime(0,0);gain.gain.linearRampToValueAtTime(.035/(j+1),ac!.currentTime+1);osc.connect(gain).connect(ac!.destination);osc.start()})}else if(ac.state==='running')await ac.suspend();else await ac.resume()
- $('#audio').innerHTML='<b>▂▅▇▃▆▂</b> Sound '+(ac.state==='running'?'on':'off')}
- return ()=>{cancelAnimationFrame(frame);st?.kill();ac?.close()}
+ bindSound($('#audio') as HTMLButtonElement)
+ return ()=>{cancelAnimationFrame(frame);st?.kill()}
 }

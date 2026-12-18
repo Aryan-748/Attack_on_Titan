@@ -12,7 +12,7 @@ with sync_playwright() as p:
  page.on("pageerror", lambda e:errors.append(str(e)))
  page.on("response",lambda r: bad.append((r.status,r.url)) if r.status>=400 and base in r.url else None)
  def go(route):
-  page.goto(base+route);expect(page.locator("main h1")).to_be_visible()
+  page.goto(base+route);expect(page.locator("main h1:visible")).to_be_visible()
  def check(name):checks.append(name);print("PASS",name,flush=True)
  go("/")
  page.get_by_role("button",name="Open the Wall Maria gate").click()
@@ -53,7 +53,8 @@ with sync_playwright() as p:
  page.locator("#spoilers").select_option("4");check("season protection and persistence")
  go("/characters/eren-yeager");expect(page.locator("[data-stage]")).to_have_count(8)
  page.get_by_role("button",name="Ocean discovery Season 3").click();expect(page.locator(".stage-copy h2")).to_have_text("Ocean discovery")
- go("/basement");page.get_by_role("button",name="Use Grisha’s key to unlock the door").click()
+ go("/basement");page.get_by_role("button",name="Enter Grisha’s basement").click()
+ page.locator(".drawer-key").click()
  page.get_by_role("button",name="Grisha’s journal Inspect").click();expect(page.locator(".book-body h2")).to_have_text("An account of a world outside")
  page.get_by_role("button",name="Next →").click();expect(page.locator(".book-count")).to_have_text("2 / 2")
  page.keyboard.press("Escape");expect(page.locator(".basement-book")).to_be_hidden()
@@ -68,6 +69,10 @@ with sync_playwright() as p:
  page.locator(".media-row input").first.check();page.reload();assert page.locator(".media-row input:checked").count()==1
  check("watch tracker persistence")
  go("/manga");assert page.locator(".media-row").count()==139
+ page.locator(".manga-desk select").select_option("85");expect(page.locator(".manga-desk h2")).to_have_text("The Basement")
+ page.locator(".manga-desk [data-chapter='1']").click();expect(page.locator(".manga-desk h2")).to_have_text("That Day")
+ go("/manga?chapter=85");expect(page.locator(".manga-desk h2")).to_have_text("The Basement")
+ go("/characters/mikasa-ackerman");assert page.locator("[data-stage]").count()<=3
  go("/relationships");page.locator("#graphmode").select_option("inheritance");page.locator("#node").select_option("Attack Titan");expect(page.locator(".graph-node")).to_have_count(3)
  go("/compare?mode=titans");page.locator("#ca").select_option("Colossal Titan");expect(page.locator(".compare-grid").first).to_contain_text("60m")
  go("/quiz");page.locator(".answer").nth(1).click();expect(page.locator("#feedback")).to_contain_text("Correct");page.locator("#next").click()
@@ -77,12 +82,12 @@ with sync_playwright() as p:
  check("all archive routes render")
  mobile=browser.new_page(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,reduced_motion="reduce")
  mobile.on("pageerror",lambda e:errors.append(str(e)))
- for path in ["/","/archive","/titans/scale","/world","/characters","/characters/levi-ackerman","/relationships","/anime","/compare","/quiz"]:
-  mobile.goto(base+path);expect(mobile.locator("h1")).to_be_visible()
+ for path in ["/","/archive","/titans/scale","/world","/characters","/characters/levi-ackerman","/manga","/basement","/relationships","/anime","/compare","/quiz"]:
+  mobile.goto(base+path);expect(mobile.locator("h1:visible")).to_be_visible()
   sizes=mobile.evaluate("({w:document.documentElement.clientWidth,s:document.documentElement.scrollWidth})")
   assert sizes["s"]<=sizes["w"]+2,(path,sizes)
   if path in ["/","/titans/scale"]:mobile.screenshot(path=str(shot/("mobile-home.png" if path=="/" else "mobile-scale.png")),full_page=path!="/")
- assert mobile.locator("h1").is_visible()
+ assert mobile.locator("h1:visible").is_visible()
  mobile.goto(base+"/intro");assert mobile.locator(".track").evaluate("(el)=>el.offsetHeight") <= 850
  check("390px touch layout and reduced motion")
  assert not errors,errors

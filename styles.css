@@ -46,3 +46,79 @@ input[type=range]{accent-color:var(--accent);padding:0;vertical-align:middle;max
 .chamber-controls[hidden]{display:none}.chamber-info .close-3d{margin:15px 0 0 12px}
 .book-cover{position:absolute;z-index:2;width:min(800px,95vw);height:min(430px,75svh);transform-origin:left center;background:repeating-linear-gradient(0deg,#49381f,#60482b 12px,#4d391e 25px);border:9px double #b39355;opacity:0;pointer-events:none;box-shadow:0 3px 22px #000}.paths-graph{background:radial-gradient(ellipse,#0c233780,#101723c0),url('/backgrounds/paths.webp') center/cover}.paths-graph .graph-node{background:#071d2ce8;border-color:#80a9c2;color:#dfedf5;box-shadow:0 0 12px #9bddff2b}.paths-graph .center{background:#d4e8fb;color:#162131;border-color:#b7d9ed}.paths-graph .graph-node:hover{background:#cee9f5;color:#152535}.mapinfo{border-left:3px solid #af905a}.map{border:7px double #b29a69;box-shadow:0 0 0 1px #3c3629,0 14px 35px #0005}.map-controls button{background:#e7d7b2;color:#30271b;border-color:#947b4b}.map-caption{background:#decca2;color:#2b251a}.map .pin-label{background:#d9c49c;text-shadow:none;color:#322718}.map .marker .pin-dot{background:#d5b575;border-color:#3e2b18}
 @media(min-width:761px) and (max-width:1050px){header .menu-toggle{display:block}header nav{display:none;position:absolute;top:76px;left:0;right:0;flex-wrap:wrap;background:#101413;padding:20px;border-bottom:1px solid var(--line)}header nav.open{display:flex}}
+
+/* Manga + anime direction: controlled noir palette; original cinematic entrance remains intact. */
+:root{--bg:#101011;--panel:#19191a;--paper:#f1eee8;--accent:#dc8e89;--muted:#b4b1ab;--line:#ffffff29;--red:#a43c37}
+header:not(.home){background:#141415f5}
+header nav{gap:clamp(11px,1.2vw,22px)}
+header .actions{gap:7px;flex-shrink:0}
+header .actions #globalSound{white-space:nowrap}
+header .on{border-bottom:1px solid var(--red)}
+.shell .mast{border-bottom:3px double #77716c}
+.shell .mast .eyebrow{color:var(--accent)}
+.shell .room-card{border:3px solid #e7e3da;box-shadow:0 0 0 1px #151515}
+.shell .room-card:before{border-color:#ffffff55}
+.shell .room-card .room-open,.shell .room-card .room-mark{color:#eeeae3}
+.shell .room-card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.shell .tile{background:#1c1c1d;border-color:#ffffff38}
+.shell .evolution{border:2px solid #b9b5ad;background:#1b1b1c}
+.stage-heading{border-bottom:1px solid #555}
+.stage-tabs button{background:#161617;border-right:1px solid #575757}
+.stage-tabs button[aria-pressed=true]{background:#f0ede7;color:#161616;box-shadow:inset 0 -4px #a43c37}
+.stage-tabs button[aria-pressed=true] small{color:#373737}
+.stage-art{border-right:2px solid #e7e3da;background-blend-mode:multiply}
+.stage-art img{filter:saturate(.82)}
+.stage-copy dl div{border-color:#777}
+.stage-copy dt{color:#dedad1}
+.stage-extra{margin-top:14px;border-top:1px solid #6b6865;padding:12px 0}
+.stage-extra summary{cursor:pointer;font:600 20px var(--head)}
+.stage-extra p{font-size:14px;margin:8px 0}
+.manga-desk{margin:0 0 30px;padding:clamp(18px,3vw,32px);border:3px solid #111;outline:1px solid #e0dbd2;background:#f1eee7;color:#171717;box-shadow:inset 0 0 0 6px #d9d5cc}
+.manga-desk-head{display:flex;align-items:flex-start;justify-content:space-between;gap:22px;padding:4px 0 22px;border-bottom:3px solid #1c1c1c}
+.manga-desk-head>div{min-width:0}.manga-desk-head h2{font-size:clamp(32px,4vw,50px);line-height:1.04;overflow-wrap:anywhere}
+.manga-desk-head .eyebrow{color:#8b2929;margin-bottom:10px}.manga-desk-head .mono{color:#5a5650;margin:10px 0}
+.manga-desk-head label{display:grid;gap:6px;max-width:42%;font-size:13px}
+.manga-desk select,.manga-desk button{background:#fffdf9;color:#171717;border:2px solid #242424}
+.manga-desk select{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.manga-desk button:hover{background:#161616;color:#fff;border-color:#161616}
+.manga-reading{padding:26px 0}.manga-reading figure{margin:0 auto;max-width:760px}.manga-reading img{display:block;width:100%;max-height:85svh;object-fit:contain}
+.manga-reading figcaption{font-size:12px;padding:8px 0;color:#383838}
+.manga-publisher{display:inline-block;background:#151515;color:#fff;padding:12px 16px;margin:12px 0}.manga-publisher:hover{background:#912f2f;color:#fff}
+.manga-preview-note{color:#5e5852;font-size:13px}
+.manga-controls{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:14px;border-top:1px solid #aaa;font-size:13px}
+.manga-controls button:disabled{color:#555;opacity:.5}
+.chapter-open{display:inline-block;border-bottom:1px solid var(--accent);font-size:14px;margin-top:8px;color:var(--accent)}
+main[data-route="/manga"] #mediaRows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+main[data-route="/manga"] .media-row{padding:18px;border:2px solid #cac6bd;background:#1a1a1b;min-width:0}
+main[data-route="/manga"] .media-row summary{font-size:23px}
+.basement-door[hidden]{display:none}
+.basement-room{position:relative;inset:auto;min-height:calc(100svh - 76px);padding:clamp(20px,4vw,48px);gap:20px}
+.basement-zones{display:grid;grid-template-columns:minmax(0,2fr) minmax(230px,1fr);gap:16px;align-items:stretch}
+.exploration-zone{background:#111d;padding:16px;border:1px solid #c7c2b6}
+.exploration-zone .artifact-tray{grid-template-columns:repeat(3,minmax(0,1fr))}
+.desk-lock{margin-bottom:12px}.drawer-key{background:#e7e3da;color:#1d1d1d;font-weight:700;border:2px solid #fff}
+.drawer-key[aria-expanded=true]{background:#222;color:#e7e3da}
+.drawer-status{font-size:13px;margin-top:6px}
+.artifact:disabled{opacity:.48;cursor:not-allowed;transform:none}
+.basement-manga-zone{background:#ede9df;color:#1a1a1a;border:3px solid #151515;outline:1px solid #e6e1d6;padding:24px;display:flex;flex-direction:column;justify-content:center;}
+.basement-manga-zone .eyebrow{color:#903431}.basement-manga-zone h2{font-size:38px;line-height:1.1;margin-bottom:10px}
+.basement-manga-zone .cta{background:#171717;color:#fff;align-self:flex-start;margin-top:20px}
+@media(max-width:1250px){header:not(.home) nav,header.home nav{display:none;position:absolute;top:76px;left:0;right:0;flex-wrap:wrap;background:#171717;padding:20px}header .menu-toggle{display:block}header nav.open{display:flex}}
+@media(max-width:760px){.basement-zones{grid-template-columns:1fr}.basement-room{justify-content:start}.room-heading{margin-bottom:0}.basement-manga-zone{padding:18px}.basement-manga-zone h2{font-size:32px}.manga-desk-head{flex-direction:column;gap:12px}.manga-desk-head label{max-width:100%;width:100%}main[data-route="/manga"] #mediaRows{grid-template-columns:1fr}.stage-art{border-right:0;border-bottom:2px solid #cac6bd}header .actions{gap:4px}header .actions button{padding:6px;font-size:11px}header .actions select{max-width:88px;font-size:10px}.logo b{font-size:15px}.logo small{font-size:6px}.logo img{width:23px;height:26px}.logo{gap:5px}}
+@media(max-width:380px){header .logo span{display:none}header{gap:6px}}
+@media(prefers-reduced-motion:reduce){.shell .room-card:hover{transform:none}}
+.chamber-canvas canvas{filter:grayscale(1) contrast(1.08)}
+.titan-ink-art{margin:18px 0;padding:10px;background:#f1eee6;color:#171717;border:2px solid #171717;outline:1px solid #ddd}
+.titan-ink-art img{max-width:100%;max-height:480px;object-fit:contain;display:block;margin:auto}
+.titan-ink-art figcaption{font-size:12px;padding:8px}
+/* Keep cinematic color in the entrance and prologue, let archive panels read like inked pages. */
+.shell .rooms .room-card{background-color:#777;background-blend-mode:normal,luminosity}
+.shell .archive-hero{background-color:#777;background-blend-mode:normal,normal,luminosity;border:3px solid #dfdcd4;min-height:420px}
+.shell .archive-hero h1{font-size:clamp(58px,7vw,100px);max-width:12ch;line-height:.98}
+.shell .stage-art{background-color:#777;background-blend-mode:normal,luminosity}
+main[data-route="/manga"] .mast{margin-bottom:25px;padding-bottom:22px}
+main[data-route="/manga"] .manga-desk{margin-bottom:25px}
+.exploration-zone .artifact{background:linear-gradient(160deg,#303030,#161616);border-color:#b3afa7;color:#f0ede6;clip-path:none;min-height:120px}
+.exploration-zone .artifact span,.exploration-zone .artifact small{color:#d4d0c7}
+.exploration-zone .artifact:hover{background:#3a3030;border-color:#dc8e89}
+@media(max-width:650px){.shell .archive-hero{min-height:330px}.shell .archive-hero h1{font-size:clamp(54px,12vw,80px)}.exploration-zone .artifact{min-height:112px;overflow-wrap:anywhere}.exploration-zone .artifact b{font-size:15px}.basement-room{padding-top:22px}}

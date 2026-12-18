@@ -34,3 +34,11 @@ Vercel deployment dpl_2aDkPB1ihqhK1z7YRQYmaTegsauy returned READY, with https://
 
 ### Final follow-up release
 - dpl_5fmLcC8hbSqauT68wMkjwoHzSAbQ READY, code 9c9019b9f284615f6ef0ead615a64c3cd6c13196. Reloaded public alias in Chromium and opened/closed Attack Titan detail immediately; panel closed successfully. Final build, typecheck, inventory and synthetic GLB tests passed. Model render and licensed imagery remain unverified/unavailable.
+
+## Manga × anime feature increment
+- Local Node 24 / Vite: TypeScript check, approved-asset schema check (0 authorized files installed), 93 static entries and production build passed.
+- Content inventory unchanged: 43 characters, Nine Titans, 104 anime entries, 139 manga chapter entries, 12 locations, 13 timeline events, 21 lore terms, 7 factions.
+- Synthetic GLB geometry/parser regression passed. Toon conversion of actual Titan models remains unverified because no authorized models are available.
+- Chromium 158 headless: all 14 groups of tests/smoke.py passed after the last UI changes, including gate and six rooms, forward/reverse prologue, true height ratio, close, search/bookmarks, spoilers, evolution, correct drawer and artifact interaction, map, timeline, media progress, manga chapter navigation/deep link, comparisons and quiz, route rendering, 390 px touch/reduced-motion, and no runtime errors or missing local resources.
+- Additional targeted desktop/mobile screenshots validated archive, manga and unlocked basement layouts; corrected mobile map artifact class collision, moved reading room above the chapter list, checked shared sound toggle state. Sound output was not listened to in the headless environment.
+- Build emits the existing Three.js chunk-size warning (lazy chunk ~675 KB uncompressed). No official art, chapter pages, or character models embedded; full authorized-asset rendering will need its own tests.

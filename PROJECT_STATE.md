@@ -41,3 +41,6 @@ Implemented first functional release of The Paths Archive. TypeScript/Vite app w
 - Verified production source commit: 9c9019b9f284615f6ef0ead615a64c3cd6c13196.
 - Vercel: dpl_5fmLcC8hbSqauT68wMkjwoHzSAbQ, READY, production alias https://the-paths-archive.vercel.app/. Final public browser check: select Attack Titan measurement and immediately close succeeded.
 - Deployment keeps existing Hobby project. No paid generation, subscription, or marketplace purchase performed. Git integration is not connected for automatic deployment; direct Vercel source-file deployments work. To enable CI, connect Aryan-748/Attack_on_Titan in existing Vercel project Settings → Git (optional; not required to view the site).
+
+## Manga × anime feature branch (first increment, 18 December 2026)
+The approved 12 decisions are in MANGA_REDESIGN.md. Retained original route architecture, eight-scene prologue, entrance, six rooms and content count. Added initial noir/crimson styling, manga chapter reader/navigation, condensed secondary character stage divisions, basement drawer and manga reading zone, opt-in non-musical effects, and preliminary toon/illustration intake. Full official manga hosting and genuine Titan illustration/mesh presentation remain dependent on cleared assets. This increment is separate from current production.

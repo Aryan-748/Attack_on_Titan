@@ -32,3 +32,10 @@ All Attack on Titan character and Titan artwork: permission unresolved. Do not c
 
 The original generation credits cover environments only. fal and to3D are not used to manufacture unauthorized character likenesses; use only cleared input material. Runway is unnecessary for live reversible DOM animations. Figma/Mobbin not required for in-place code changes; no proprietary interface copied.
 - Additional potential giant-form candidates (not cleared): [Eren Founding Titan F.V., HiGuys920](https://sketchfab.com/3d-models/aot-4-eren-founding-titan-fv-3d-model-af2213be24e04460ba155ca0c65c4ad1) is listed CC BY but explicitly references MAPPA rights and exceeds recommended mesh budget; [Eren Founding Titan, self-study](https://sketchfab.com/3d-models/eren-founding-titan-78ea8238926145bc8af89d82aca49e8a) also lists CC BY and needs provenance/optimization. Neither is installed.
+
+## Manga redesign intake
+- `manga`: chapter ID → ordered array of page images. Each entry uses the existing src, credit, source, license and permission schema. Only approved files under public/assets-cleared/ may be included; chapters must exist in media.json. Page controls render only registered assets.
+- `titanIllustrations`: Titan slug → one approved image with the same credit and rights metadata. Shown in the selected Titan's inspection record.
+- User reference AnyFlip Volume 1 listing is not cleared for redistribution. Official publisher collection is linked from the reading room, not downloaded. Only use manga pages and authentic illustrations for which public hosting rights can be confirmed.
+- New sound effects are short, synthesized Web Audio noise; no music or extracted audio.
+- Existing generated environments are retained. Three.js toon path uses a project-created gradient texture; no real model has yet been rendered with it.
