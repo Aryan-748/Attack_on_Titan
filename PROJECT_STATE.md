@@ -36,3 +36,8 @@ Implemented first functional release of The Paths Archive. TypeScript/Vite app w
 ### First immersive production verification
 - Commit 0891337bd55ce420cfe39779d730863efae39e38 and deployment dpl_HE4BozPQKN8ufaSEgiU2xpnCnumK reached READY at the existing https://the-paths-archive.vercel.app/ alias. Follow-up stability and model normalization tests are recorded separately.
 - GLTFLoader parses a synthetic GLB in the non-rendered geometry unit test, with true model scaling and ground alignment checked mathematically. No real character GLB or official anime portrait has been included.
+
+### Current production
+- Verified production source commit: 9c9019b9f284615f6ef0ead615a64c3cd6c13196.
+- Vercel: dpl_5fmLcC8hbSqauT68wMkjwoHzSAbQ, READY, production alias https://the-paths-archive.vercel.app/. Final public browser check: select Attack Titan measurement and immediately close succeeded.
+- Deployment keeps existing Hobby project. No paid generation, subscription, or marketplace purchase performed. Git integration is not connected for automatic deployment; direct Vercel source-file deployments work. To enable CI, connect Aryan-748/Attack_on_Titan in existing Vercel project Settings → Git (optional; not required to view the site).
