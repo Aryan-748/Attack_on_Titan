@@ -26,3 +26,5 @@
 - [ ] Install Founder GLBs and test actual meshes, textures, rig/idle, 360° rotation on hardware
 - [ ] Expand minor-character life stages and verify canon references page by page
 - [ ] Full mobile/reduced-motion/hardware WebGL regression and performance audit
+- [x] First immersive release deployed and live gate/basement/stage/scale/map interactions verified
+- [x] GLB parsing and bounds normalization verified on a non-Titan synthetic test fixture

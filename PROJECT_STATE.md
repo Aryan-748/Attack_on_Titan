@@ -32,3 +32,7 @@ Implemented first functional release of The Paths Archive. TypeScript/Vite app w
 - Basement interactive key, lock, door, interior environment and six inspectable artifacts, book close/reopen and page navigation, references, Season 3 sealing. The actual family photograph is absent pending authorization; artifact UI explains it without reproducing it.
 - User-authorized free-service-only development. New original environment assets compressed to ~203 KB total. Vercel Hobby existing project remains target. No paid plugin generation.
 - Pending: obtain confirmed artwork and models, verify all stage references against primary material, improve secondary-character timeline detail, run hardware WebGL tests, complete per-device performance and accessibility checks. See ASSET_MANIFEST.md.
+
+### First immersive production verification
+- Commit 0891337bd55ce420cfe39779d730863efae39e38 and deployment dpl_HE4BozPQKN8ufaSEgiU2xpnCnumK reached READY at the existing https://the-paths-archive.vercel.app/ alias. Follow-up stability and model normalization tests are recorded separately.
+- GLTFLoader parses a synthetic GLB in the non-rendered geometry unit test, with true model scaling and ground alignment checked mathematically. No real character GLB or official anime portrait has been included.

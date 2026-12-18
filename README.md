@@ -19,3 +19,11 @@ See PROJECT_STATE.md, TASKS.md, ARCHITECTURE.md, STORYBOARD.md, ASSET_MANIFEST.m
 
 ## Live release
 https://the-paths-archive.vercel.app/ — public Vercel Hobby deployment. Source delivery succeeded after the Git-based Vercel import returned a Git metadata error. For automatic updates, connect Aryan-748/Attack_on_Titan under Vercel Project Settings → Git.
+
+## Immersive routes
+- / — animated featured gate entrance; /intro — original reversible prologue.
+- /archive — six-room archive; /basement — interactive key and artifacts.
+- /characters/:slug — spoiler-filtered life stages and dossier.
+- /titans/scale — WebGL chamber (lazy loaded) and accessible height measurements. /titans/founders — enormous forms exhibit, dimensions intentionally unspecified.
+- /paths — relationship and inheritance portal.
+Run npm run typecheck, npm run build, node scripts/validate-content.mjs and node tests/model-scale.mjs (Node 22.18+ with type stripping). See PROJECT_STATE.md, TASKS.md, ASSET_MANIFEST.md and TEST_REPORT.md. Actual official character art and accurate Titan models require rights clearance before adding to cleared-assets.json.
