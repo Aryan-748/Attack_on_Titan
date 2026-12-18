@@ -1,0 +1,133 @@
+[
+  {
+    "name": "Cart Titan",
+    "height": 4,
+    "form": "Pieck Finger",
+    "s": 4,
+    "ability": "Quadrupedal mobility, long endurance and repeated transformations. Can carry platforms and military equipment.",
+    "weak": "Less direct striking power than most other shifters. Its nape remains vulnerable.",
+    "history": [
+      "Pieck Finger"
+    ],
+    "source": "Season 3 ep. 53; Season 4 ep. 61, 64–65",
+    "note": "Approximate standing measurement of the selected quadrupedal form."
+  },
+  {
+    "name": "Jaw Titan",
+    "height": 5,
+    "form": "Porco Galliard",
+    "s": 4,
+    "ability": "Exceptional agility and powerful claws and jaws capable of breaking hardened Titan crystal.",
+    "weak": "Short reach and relatively low mass require close-range attacks.",
+    "history": [
+      "Marcel Galliard",
+      "Ymir",
+      "Porco Galliard",
+      "Falco Grice"
+    ],
+    "source": "Season 2 ep. 30–35; Season 4 ep. 61, 66",
+    "note": "Representative form. Falco's later winged form differs."
+  },
+  {
+    "name": "Founding Titan",
+    "height": 13,
+    "form": "Frieda Reiss",
+    "s": 3,
+    "ability": "Can influence Subjects of Ymir, their memories and Titan bodies through the Paths.",
+    "weak": "Royal blood and the vow renouncing war constrain access. A non-royal inheritor can access power through contact with a royal-blooded Titan.",
+    "history": [
+      "Ymir Fritz",
+      "Karl Fritz",
+      "Uri Reiss",
+      "Frieda Reiss",
+      "Grisha Yeager",
+      "Eren Yeager"
+    ],
+    "source": "Season 3 ep. 43–44; Final Season ep. 80",
+    "note": "Frieda's representative form. Eren's skeletal Founder has no reliably established total height."
+  },
+  {
+    "name": "Female Titan",
+    "height": 14,
+    "form": "Annie Leonhart",
+    "s": 1,
+    "ability": "Agile fighting, selective hardening, accelerated regeneration and attracting nearby Pure Titans with a scream.",
+    "weak": "Limited endurance and vulnerability to restrained movement. Crystal protection can immobilize the user.",
+    "history": [
+      "Annie Leonhart"
+    ],
+    "source": "Season 1 ep. 17–25",
+    "note": "Annie's representative form."
+  },
+  {
+    "name": "Attack Titan",
+    "height": 15,
+    "form": "Eren Yeager",
+    "s": 1,
+    "ability": "Powerful close combat and regeneration. Its inheritance can transmit memories from future inheritors.",
+    "weak": "No innate immunity to nape injury. Fatigue and the inheritor's physical condition affect transformations.",
+    "history": [
+      "Eren Kruger",
+      "Grisha Yeager",
+      "Eren Yeager"
+    ],
+    "source": "Season 1 ep. 8–13; Season 3 ep. 58; Final Season ep. 79",
+    "note": "Eren's standard Attack Titan form."
+  },
+  {
+    "name": "Armored Titan",
+    "height": 15,
+    "form": "Reiner Braun",
+    "s": 1,
+    "ability": "Hardened armor plates resist ordinary attacks, enabling charges through structures.",
+    "weak": "Joints are less protected. Specialized anti-Titan weapons can pierce or break the armor.",
+    "history": [
+      "Reiner Braun"
+    ],
+    "source": "Season 1 ep. 2; Season 2 ep. 31–32; Season 3 ep. 51–52",
+    "note": "Reiner's representative form."
+  },
+  {
+    "name": "War Hammer Titan",
+    "height": 15,
+    "form": "Lara Tybur",
+    "s": 4,
+    "ability": "Creates weapons and structures from hardening. The user can operate the Titan from a separate crystal connected by a cable.",
+    "weak": "Hardening consumes stamina. Severing the connection can disable the remote body.",
+    "history": [
+      "Tybur family",
+      "Lara Tybur",
+      "Eren Yeager"
+    ],
+    "source": "Final Season ep. 65–66",
+    "note": "Approximate representative height."
+  },
+  {
+    "name": "Beast Titan",
+    "height": 17,
+    "form": "Zeke Yeager",
+    "s": 2,
+    "ability": "Zeke's ape-like body enables powerful long-range throws. His royal lineage permits special control of Titans created using his spinal fluid.",
+    "weak": "Susceptible to high-speed close combat. Other inheritors may have very different animal forms.",
+    "history": [
+      "Tom Ksaver",
+      "Zeke Yeager"
+    ],
+    "source": "Season 2 ep. 26; Season 3 ep. 53–54; Final Season ep. 74",
+    "note": "Zeke's form. Animal characteristics vary by inheritor."
+  },
+  {
+    "name": "Colossal Titan",
+    "height": 60,
+    "form": "Bertholdt Hoover",
+    "s": 1,
+    "ability": "Extreme size, hot steam and destructive energy released at transformation.",
+    "weak": "Slow movement and rapid muscle consumption while producing steam.",
+    "history": [
+      "Bertholdt Hoover",
+      "Armin Arlert"
+    ],
+    "source": "Season 1 ep. 1, 5; Season 3 ep. 53–55",
+    "note": "Representative form shared by Bertholdt and Armin."
+  }
+]

@@ -1,0 +1,1 @@
+{"framework":"vite","buildCommand":"npm run build","outputDirectory":"dist","rewrites":[{"source":"/((?!assets/|backgrounds/|mark.svg|robots.txt|sitemap.xml).*)","destination":"/index.html"}]}

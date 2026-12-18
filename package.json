@@ -1,0 +1,22 @@
+{
+  "name": "paths",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "vite build && node scripts/static-routes.mjs",
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/anton": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "fuse.js": "^7.5.0",
+    "gsap": "^3.15.1",
+    "vite": "^6.4.6"
+  }
+}

@@ -1,0 +1,1950 @@
+{
+  "anime": [
+    {
+      "id": "1",
+      "title": "To You, in 2000 Years: The Fall of Shiganshina, Part 1",
+      "date": "2013-04-07",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "Eren watches the Scouts limp home before an enormous face appears above the wall."
+    },
+    {
+      "id": "2",
+      "title": "That Day: The Fall of Shiganshina, Part 2",
+      "date": "2013-04-14",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "Refugees crowd the inner districts as Eren makes a vow about his future."
+    },
+    {
+      "id": "3",
+      "title": "A Dim Light Amid Despair: Humanity's Comeback, Part 1",
+      "date": "2013-04-21",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "A balance test threatens to end Eren’s military career before it begins."
+    },
+    {
+      "id": "4",
+      "title": "The Night of the Closing Ceremony: Humanity's Comeback, Part 2",
+      "date": "2013-04-28",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "Graduation gives the cadets a choice of regiments and little time to celebrate."
+    },
+    {
+      "id": "5",
+      "title": "First Battle: The Struggle for Trost, Part 1",
+      "date": "2013-05-05",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "The recruits face real Titans in Trost and Armin freezes under pressure."
+    },
+    {
+      "id": "6",
+      "title": "The World the Girl Saw: The Struggle for Trost, Part 2",
+      "date": "2013-05-12",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "A memory of her first meeting with Eren guides Mikasa through the fighting."
+    },
+    {
+      "id": "7",
+      "title": "Small Blade: The Struggle for Trost, Part 3",
+      "date": "2013-05-19",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "Stranded above the streets, the cadets witness one Titan attacking another."
+    },
+    {
+      "id": "8",
+      "title": "I Can Hear His Heartbeat: The Struggle for Trost, Part 4",
+      "date": "2013-05-26",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "Armin devises a way to reach the fuel stores beneath headquarters."
+    },
+    {
+      "id": "9",
+      "title": "Whereabouts of His Left Arm: The Struggle for Trost, Part 5",
+      "date": "2013-06-02",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "The Garrison demands an explanation for Eren’s return."
+    },
+    {
+      "id": "10",
+      "title": "Response: The Struggle for Trost, Part 6",
+      "date": "2013-06-09",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "Armin stakes the lives of his friends on a single appeal to the soldiers."
+    },
+    {
+      "id": "11",
+      "title": "Idol: The Struggle for Trost, Part 7",
+      "date": "2013-06-16",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "Pixis asks the troops to gamble on a boulder large enough to seal the gate."
+    },
+    {
+      "id": "12",
+      "title": "Wound: The Struggle for Trost, Part 8",
+      "date": "2013-06-23",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "With the mission faltering, Armin tries to reach Eren inside the Titan."
+    },
+    {
+      "id": "13",
+      "title": "Primal Desire: The Struggle for Trost, Part 9",
+      "date": "2013-06-30",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "The escort teams race to clear a path through Trost for Eren."
+    },
+    {
+      "id": "14",
+      "title": "Can't Look into His Eyes Yet: Eve of the Counterattack, Part 1",
+      "date": "2013-07-14",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "A tribunal weighs who should take custody of Eren and his power."
+    },
+    {
+      "id": "15",
+      "title": "Special Operations Squad: Eve of the Counterattack, Part 2",
+      "date": "2013-07-21",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "At an isolated castle, Hange introduces Eren to a very different kind of Titan research."
+    },
+    {
+      "id": "16",
+      "title": "What Needs to Be Done Now: Eve of the Counterattack, Part 3",
+      "date": "2013-07-28",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "Erwin tells the graduates exactly what joining the Scouts could cost them."
+    },
+    {
+      "id": "17",
+      "title": "Female Titan: The 57th Exterior Scouting Mission, Part 1",
+      "date": "2013-08-04",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "An intelligent Titan cuts through the scouting formation and studies Armin’s face."
+    },
+    {
+      "id": "18",
+      "title": "Forest of Giant Trees: The 57th Exterior Scouting Mission, Part 2",
+      "date": "2013-08-11",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "Levi leads his squad under the forest canopy with a pursuer close behind."
+    },
+    {
+      "id": "19",
+      "title": "Bite: The 57th Exterior Scouting Mission, Part 3",
+      "date": "2013-08-18",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "Eren must decide whether to transform or trust the veterans riding beside him."
+    },
+    {
+      "id": "20",
+      "title": "Erwin Smith: The 57th Exterior Scouting Mission, Part 4",
+      "date": "2013-08-25",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "The Scouts try to extract a captive before help can arrive."
+    },
+    {
+      "id": "21",
+      "title": "Crushing Blow: The 57th Exterior Scouting Mission, Part 5",
+      "date": "2013-09-01",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "A second attack in the forest forces Eren to confront the cost of his choice."
+    },
+    {
+      "id": "22",
+      "title": "The Defeated: The 57th Exterior Scouting Mission, Part 6",
+      "date": "2013-09-08",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "Levi and Mikasa pursue the Female Titan as the expedition falls apart."
+    },
+    {
+      "id": "23",
+      "title": "Smile: Assault on Stohess, Part 1",
+      "date": "2013-09-15",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "Armin approaches Annie with a request that tests an old friendship."
+    },
+    {
+      "id": "24",
+      "title": "Mercy: Assault on Stohess, Part 2",
+      "date": "2013-09-22",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "A hidden passage becomes a trap, leaving Eren struggling to fight back."
+    },
+    {
+      "id": "25",
+      "title": "Wall: Assault on Stohess, Part 3",
+      "date": "2013-09-29",
+      "group": "Season 1",
+      "s": 1,
+      "summary": "The battle spills onto Wall Sina and exposes a secret in the masonry."
+    },
+    {
+      "id": "26",
+      "title": "Beast Titan",
+      "date": "2017-04-01",
+      "group": "Season 2",
+      "s": 2,
+      "summary": "A strange Titan takes an interest in the equipment of a stranded Scout."
+    },
+    {
+      "id": "27",
+      "title": "I'm Home",
+      "date": "2017-04-08",
+      "group": "Season 2",
+      "s": 2,
+      "summary": "Sasha returns to familiar hunting grounds and finds a child in danger."
+    },
+    {
+      "id": "28",
+      "title": "Southwestward",
+      "date": "2017-04-15",
+      "group": "Season 2",
+      "s": 2,
+      "summary": "Two search parties compare their findings and shelter in a ruined castle."
+    },
+    {
+      "id": "29",
+      "title": "Soldier",
+      "date": "2017-04-22",
+      "group": "Season 2",
+      "s": 2,
+      "summary": "Nightfall brings a siege that leaves unarmed recruits dependent on a handful of veterans."
+    },
+    {
+      "id": "30",
+      "title": "Historia",
+      "date": "2017-04-29",
+      "group": "Season 2",
+      "s": 2,
+      "summary": "Ymir recalls a promise made in the snow as the tower begins to crumble."
+    },
+    {
+      "id": "31",
+      "title": "Warrior",
+      "date": "2017-05-06",
+      "group": "Season 2",
+      "s": 2,
+      "summary": "A conversation atop the wall changes what Eren knows about his fellow cadets."
+    },
+    {
+      "id": "32",
+      "title": "Close Combat",
+      "date": "2017-05-13",
+      "group": "Season 2",
+      "s": 2,
+      "summary": "Eren puts a lesson from Annie to use against an armored opponent."
+    },
+    {
+      "id": "33",
+      "title": "The Hunters",
+      "date": "2017-05-20",
+      "group": "Season 2",
+      "s": 2,
+      "summary": "The Scouts set out to recover their missing comrades before nightfall."
+    },
+    {
+      "id": "34",
+      "title": "Opening",
+      "date": "2017-05-27",
+      "group": "Season 2",
+      "s": 2,
+      "summary": "Eren wakes high in the forest with his captors waiting for sunset."
+    },
+    {
+      "id": "35",
+      "title": "Children",
+      "date": "2017-06-03",
+      "group": "Season 2",
+      "s": 2,
+      "summary": "Ymir’s memories explain why she refuses to leave without Historia."
+    },
+    {
+      "id": "36",
+      "title": "Charge",
+      "date": "2017-06-10",
+      "group": "Season 2",
+      "s": 2,
+      "summary": "Erwin draws a swarm of Titans into the path of the fleeing Warriors."
+    },
+    {
+      "id": "37",
+      "title": "Scream",
+      "date": "2017-06-17",
+      "group": "Season 2",
+      "s": 2,
+      "summary": "An encounter with a familiar Titan awakens a power Eren cannot explain."
+    },
+    {
+      "id": "38",
+      "title": "Smoke Signal",
+      "date": "2018-07-23",
+      "group": "Season 3 · Part 1",
+      "s": 3,
+      "summary": "The Scouts abandon a safe house as their enemies turn out to be human."
+    },
+    {
+      "id": "39",
+      "title": "Pain",
+      "date": "2018-07-30",
+      "group": "Season 3 · Part 1",
+      "s": 3,
+      "summary": "Levi races through city streets against a gunman from his childhood."
+    },
+    {
+      "id": "40",
+      "title": "Old Story",
+      "date": "2018-08-06",
+      "group": "Season 3 · Part 1",
+      "s": 3,
+      "summary": "Historia recounts her upbringing while the Scouts investigate the royal family."
+    },
+    {
+      "id": "41",
+      "title": "Trust",
+      "date": "2018-08-13",
+      "group": "Season 3 · Part 1",
+      "s": 3,
+      "summary": "A trap gives the Scouts a chance to challenge the official account of a murder."
+    },
+    {
+      "id": "42",
+      "title": "Reply",
+      "date": "2018-08-20",
+      "group": "Season 3 · Part 1",
+      "s": 3,
+      "summary": "A report from the frontier tests where the ruling council’s loyalties lie."
+    },
+    {
+      "id": "43",
+      "title": "Sin",
+      "date": "2018-08-27",
+      "group": "Season 3 · Part 1",
+      "s": 3,
+      "summary": "In a cavern beneath a chapel, Eren sees what his father did years earlier."
+    },
+    {
+      "id": "44",
+      "title": "Wish",
+      "date": "2018-09-03",
+      "group": "Season 3 · Part 1",
+      "s": 3,
+      "summary": "Historia must decide whether to accept the role her father prepared for her."
+    },
+    {
+      "id": "45",
+      "title": "Outside the Walls of Orvud District",
+      "date": "2018-09-10",
+      "group": "Season 3 · Part 1",
+      "s": 3,
+      "summary": "The Scouts race to defend Orvud from a Titan too large for conventional tactics."
+    },
+    {
+      "id": "46",
+      "title": "Ruler of the Walls",
+      "date": "2018-09-17",
+      "group": "Season 3 · Part 1",
+      "s": 3,
+      "summary": "Historia joins the operation to stop Rod before he reaches the district."
+    },
+    {
+      "id": "47",
+      "title": "Friends",
+      "date": "2018-09-24",
+      "group": "Season 3 · Part 1",
+      "s": 3,
+      "summary": "A wounded Kenny recalls the king who changed his ambitions."
+    },
+    {
+      "id": "48",
+      "title": "Bystander",
+      "date": "2018-10-08",
+      "group": "Season 3 · Part 1",
+      "s": 3,
+      "summary": "Keith Shadis tells Eren how he first met Grisha outside the walls."
+    },
+    {
+      "id": "49",
+      "title": "Night of the Battle to Retake the Wall",
+      "date": "2018-10-15",
+      "group": "Season 3 · Part 1",
+      "s": 3,
+      "summary": "The Scouts share a rare feast before departing for Shiganshina."
+    },
+    {
+      "id": "50",
+      "title": "The Town Where Everything Began",
+      "date": "2019-04-29",
+      "group": "Season 3 · Part 2",
+      "s": 3,
+      "summary": "Armin notices signs that the abandoned district is occupied."
+    },
+    {
+      "id": "51",
+      "title": "Thunder Spears",
+      "date": "2019-05-06",
+      "group": "Season 3 · Part 2",
+      "s": 3,
+      "summary": "A new explosive weapon gives the Scouts a chance against Reiner."
+    },
+    {
+      "id": "52",
+      "title": "Descent",
+      "date": "2019-05-13",
+      "group": "Season 3 · Part 2",
+      "s": 3,
+      "summary": "Bertholdt enters the battle and turns the district into a furnace."
+    },
+    {
+      "id": "53",
+      "title": "Perfect Game",
+      "date": "2019-05-20",
+      "group": "Season 3 · Part 2",
+      "s": 3,
+      "summary": "The Beast Titan traps the horses and recruits under a barrage of stones."
+    },
+    {
+      "id": "54",
+      "title": "Hero",
+      "date": "2019-05-27",
+      "group": "Season 3 · Part 2",
+      "s": 3,
+      "summary": "Erwin leads a diversion while Armin tests a theory about the Colossal Titan."
+    },
+    {
+      "id": "55",
+      "title": "Midnight Sun",
+      "date": "2019-06-03",
+      "group": "Season 3 · Part 2",
+      "s": 3,
+      "summary": "A single dose of serum forces Levi to choose between two lives."
+    },
+    {
+      "id": "56",
+      "title": "The Basement",
+      "date": "2019-06-10",
+      "group": "Season 3 · Part 2",
+      "s": 3,
+      "summary": "The survivors finally reach the locked room beneath Eren’s childhood home."
+    },
+    {
+      "id": "57",
+      "title": "That Day",
+      "date": "2019-06-17",
+      "group": "Season 3 · Part 2",
+      "s": 3,
+      "summary": "Grisha’s account begins with a forbidden trip to see an airship."
+    },
+    {
+      "id": "58",
+      "title": "Attack Titan",
+      "date": "2019-06-24",
+      "group": "Season 3 · Part 2",
+      "s": 3,
+      "summary": "A stranger at the border gives Grisha a mission inside the walls."
+    },
+    {
+      "id": "59",
+      "title": "The Other Side of the Wall",
+      "date": "2019-07-01",
+      "group": "Season 3 · Part 2",
+      "s": 3,
+      "summary": "The Scouts reach the shore and Eren looks past the waves."
+    },
+    {
+      "id": "60",
+      "title": "The Other Side of the Sea",
+      "date": "2020-12-07",
+      "group": "Final Season · Part 1",
+      "s": 4,
+      "summary": "Young Warrior candidates try to break a stalemate at Fort Slava."
+    },
+    {
+      "id": "61",
+      "title": "Midnight Train",
+      "date": "2020-12-14",
+      "group": "Final Season · Part 1",
+      "s": 4,
+      "summary": "A train carries the soldiers home as Marley weighs the future of Titan warfare."
+    },
+    {
+      "id": "62",
+      "title": "The Door of Hope",
+      "date": "2020-12-21",
+      "group": "Final Season · Part 1",
+      "s": 4,
+      "summary": "Reiner remembers the children selected for the mission to Paradis."
+    },
+    {
+      "id": "63",
+      "title": "From One Hand to Another",
+      "date": "2020-12-28",
+      "group": "Final Season · Part 1",
+      "s": 4,
+      "summary": "Falco delivers letters for a wounded man as Liberio prepares for a festival."
+    },
+    {
+      "id": "64",
+      "title": "Declaration of War",
+      "date": "2021-01-11",
+      "group": "Final Season · Part 1",
+      "s": 4,
+      "summary": "Willy addresses the world while Reiner meets an old comrade below the stage."
+    },
+    {
+      "id": "65",
+      "title": "The War Hammer Titan",
+      "date": "2021-01-18",
+      "group": "Final Season · Part 1",
+      "s": 4,
+      "summary": "A new opponent shapes weapons out of hardened Titan tissue in Liberio."
+    },
+    {
+      "id": "66",
+      "title": "Assault",
+      "date": "2021-01-25",
+      "group": "Final Season · Part 1",
+      "s": 4,
+      "summary": "The Scouts strike from the rooftops as Marley’s Warriors regroup."
+    },
+    {
+      "id": "67",
+      "title": "Assassin's Bullet",
+      "date": "2021-02-01",
+      "group": "Final Season · Part 1",
+      "s": 4,
+      "summary": "Two candidates board the departing airship in pursuit of the raiders."
+    },
+    {
+      "id": "68",
+      "title": "Brave Volunteers",
+      "date": "2021-02-08",
+      "group": "Final Season · Part 1",
+      "s": 4,
+      "summary": "A captured survey ship brings Paradis unexpected partners from abroad."
+    },
+    {
+      "id": "69",
+      "title": "A Sound Argument",
+      "date": "2021-02-15",
+      "group": "Final Season · Part 1",
+      "s": 4,
+      "summary": "An offer from Hizuru raises questions about Historia’s future."
+    },
+    {
+      "id": "70",
+      "title": "Deceiver",
+      "date": "2021-02-22",
+      "group": "Final Season · Part 1",
+      "s": 4,
+      "summary": "Gabi and Falco escape custody and accept shelter from an unsuspecting family."
+    },
+    {
+      "id": "71",
+      "title": "Guides",
+      "date": "2021-03-01",
+      "group": "Final Season · Part 1",
+      "s": 4,
+      "summary": "An explosion at headquarters exposes a split within the military."
+    },
+    {
+      "id": "72",
+      "title": "Children of the Forest",
+      "date": "2021-03-08",
+      "group": "Final Season · Part 1",
+      "s": 4,
+      "summary": "A restaurant visit brings Sasha’s family face to face with the children from Marley."
+    },
+    {
+      "id": "73",
+      "title": "Savagery",
+      "date": "2021-03-22",
+      "group": "Final Season · Part 1",
+      "s": 4,
+      "summary": "Eren confronts his closest friends while Levi faces a crisis in the forest."
+    },
+    {
+      "id": "74",
+      "title": "Sole Salvation",
+      "date": "2021-03-22",
+      "group": "Final Season · Part 1",
+      "s": 4,
+      "summary": "Zeke remembers the mentor who shared his secret ambition."
+    },
+    {
+      "id": "75",
+      "title": "Above and Below",
+      "date": "2021-03-29",
+      "group": "Final Season · Part 1",
+      "s": 4,
+      "summary": "Pieck offers Eren a way to identify the enemy in Shiganshina."
+    },
+    {
+      "id": "76",
+      "title": "Judgment",
+      "date": "2022-01-10",
+      "group": "Final Season · Part 2",
+      "s": 4,
+      "summary": "Marley launches an airborne counterattack before the brothers can reunite."
+    },
+    {
+      "id": "77",
+      "title": "Sneak Attack",
+      "date": "2022-01-17",
+      "group": "Final Season · Part 2",
+      "s": 4,
+      "summary": "The imprisoned Scouts debate whether to help Eren reach Zeke."
+    },
+    {
+      "id": "78",
+      "title": "Two Brothers",
+      "date": "2022-01-24",
+      "group": "Final Season · Part 2",
+      "s": 4,
+      "summary": "A desperate sprint across the battlefield ends in an unexpected meeting."
+    },
+    {
+      "id": "79",
+      "title": "Memories of the Future",
+      "date": "2022-01-31",
+      "group": "Final Season · Part 2",
+      "s": 4,
+      "summary": "The brothers walk through Grisha’s memories and discover who influenced his choices."
+    },
+    {
+      "id": "80",
+      "title": "From You, 2,000 Years Ago",
+      "date": "2022-02-07",
+      "group": "Final Season · Part 2",
+      "s": 4,
+      "summary": "Ymir’s life under an ancient king sheds light on the origin of the walls."
+    },
+    {
+      "id": "81",
+      "title": "Thaw",
+      "date": "2022-02-14",
+      "group": "Final Season · Part 2",
+      "s": 4,
+      "summary": "The Scouts battle loose Titans as the collapse of hardening frees a prisoner."
+    },
+    {
+      "id": "82",
+      "title": "Sunset",
+      "date": "2022-02-21",
+      "group": "Final Season · Part 2",
+      "s": 4,
+      "summary": "Annie tells Hitch about her childhood while the island celebrates an uncertain victory."
+    },
+    {
+      "id": "83",
+      "title": "Pride",
+      "date": "2022-02-28",
+      "group": "Final Season · Part 2",
+      "s": 4,
+      "summary": "Connie returns to his village as former enemies begin to cooperate."
+    },
+    {
+      "id": "84",
+      "title": "Night of the End",
+      "date": "2022-03-07",
+      "group": "Final Season · Part 2",
+      "s": 4,
+      "summary": "A campfire discussion forces the uneasy allies to answer for past betrayals."
+    },
+    {
+      "id": "85",
+      "title": "Traitor",
+      "date": "2022-03-14",
+      "group": "Final Season · Part 2",
+      "s": 4,
+      "summary": "Armin and Connie attempt to secure the flying boat without firing on old friends."
+    },
+    {
+      "id": "86",
+      "title": "Retrospective",
+      "date": "2022-03-21",
+      "group": "Final Season · Part 2",
+      "s": 4,
+      "summary": "The engineers propose a risky escape by sea as reinforcements approach."
+    },
+    {
+      "id": "87",
+      "title": "The Dawn of Humanity",
+      "date": "2022-04-04",
+      "group": "Final Season · Part 2",
+      "s": 4,
+      "summary": "Mikasa remembers the Scouts’ first visit across the sea as the fleet readies its guns."
+    },
+    {
+      "id": "SP1",
+      "title": "The Final Chapters (Part 1)",
+      "date": "2023-03-04",
+      "group": "Final Chapters · Specials",
+      "s": 4,
+      "summary": "The march reaches the mainland while the Alliance races to get its aircraft off the ground."
+    },
+    {
+      "id": "88",
+      "title": "The Rumbling",
+      "date": "2023-11-05",
+      "group": "Final Chapters · Episodic cut",
+      "s": 4,
+      "summary": "Two boys seek an escape as the advancing Titans reach their city."
+    },
+    {
+      "id": "89",
+      "title": "The Wings of Freedom",
+      "date": "2023-11-05",
+      "group": "Final Chapters · Episodic cut",
+      "s": 4,
+      "summary": "The mechanics need time to launch the flying boat at Odiha."
+    },
+    {
+      "id": "90",
+      "title": "In the Depths of Despair",
+      "date": "2023-11-05",
+      "group": "Final Chapters · Episodic cut",
+      "s": 4,
+      "summary": "Refugees converge on Fort Salta as the Alliance approaches by air."
+    },
+    {
+      "id": "SP2",
+      "title": "The Final Chapters (Part 2)",
+      "date": "2023-11-05",
+      "group": "Final Chapters · Specials",
+      "s": 4,
+      "summary": "Above Fort Salta, the Alliance makes a last attempt to reach Eren and end the march."
+    },
+    {
+      "id": "91",
+      "title": "The Battle of Heaven and Earth",
+      "date": "2023-11-19",
+      "group": "Final Chapters · Episodic cut",
+      "s": 4,
+      "summary": "The Alliance lands on the Founder and encounters defenders from earlier generations."
+    },
+    {
+      "id": "92",
+      "title": "Dedicate Your Heart",
+      "date": "2023-11-19",
+      "group": "Final Chapters · Episodic cut",
+      "s": 4,
+      "summary": "A conversation in the Paths gives Armin an unexpected way to help his friends."
+    },
+    {
+      "id": "93",
+      "title": "A Long Dream",
+      "date": "2023-11-19",
+      "group": "Final Chapters · Episodic cut",
+      "s": 4,
+      "summary": "Mikasa imagines another life before making her final approach."
+    },
+    {
+      "id": "94",
+      "title": "Toward the Tree on That Hill",
+      "date": "2023-11-19",
+      "group": "Final Chapters · Episodic cut",
+      "s": 4,
+      "summary": "A promise between friends comes into focus as the survivors face the years ahead."
+    },
+    {
+      "id": "OVA1",
+      "title": "Ilse's Notebook: Memoirs of a Scout Regiment Member",
+      "date": "2013-12-09",
+      "group": "OVA",
+      "s": 1,
+      "summary": "A notebook found in the woods records a Scout’s encounter with a Titan that spoke."
+    },
+    {
+      "id": "OVA2",
+      "title": "The Sudden Visitor: The Torturous Curse of Youth",
+      "date": "2014-04-09",
+      "group": "OVA",
+      "s": 1,
+      "summary": "Jean challenges Sasha to a cooking contest and needs a recipe from home."
+    },
+    {
+      "id": "OVA3",
+      "title": "Distress",
+      "date": "2014-08-08",
+      "group": "OVA",
+      "s": 1,
+      "summary": "A training exercise turns into a rescue when bandits steal equipment and seize a cadet."
+    },
+    {
+      "id": "OVA4",
+      "title": "No Regrets: Part 1",
+      "date": "2014-12-09",
+      "group": "OVA",
+      "s": 2,
+      "summary": "An offer from Erwin gives Levi and his friends a route out of the Underground."
+    },
+    {
+      "id": "OVA5",
+      "title": "No Regrets: Part 2",
+      "date": "2015-04-09",
+      "group": "OVA",
+      "s": 2,
+      "summary": "A storm scatters the expedition and tests Levi’s resolve to carry out his secret mission."
+    },
+    {
+      "id": "OVA6",
+      "title": "Wall Sina, Goodbye: Part One",
+      "date": "2017-12-09",
+      "group": "OVA",
+      "s": 3,
+      "summary": "Annie takes a missing-person case in Stohess the day before an expedition."
+    },
+    {
+      "id": "OVA7",
+      "title": "Wall Sina, Goodbye: Part Two",
+      "date": "2018-04-09",
+      "group": "OVA",
+      "s": 3,
+      "summary": "The search for Carly draws Annie into a dangerous trade in illegal drugs."
+    },
+    {
+      "id": "OVA8",
+      "title": "Lost in the Cruel World",
+      "date": "2018-08-09",
+      "group": "OVA",
+      "s": 3,
+      "summary": "Mikasa imagines a childhood in which her parents survived and Eren still dreamed of escape."
+    }
+  ],
+  "manga": [
+    {
+      "id": "1",
+      "title": "To You, 2,000 Years from Now",
+      "date": "2010-03-17",
+      "group": "Volume 1",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "2",
+      "title": "That Day",
+      "date": "2010-03-17",
+      "group": "Volume 1",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "3",
+      "title": "Night of the Disbanding Ceremony",
+      "date": "2010-03-17",
+      "group": "Volume 1",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "4",
+      "title": "First Battle",
+      "date": "2010-03-17",
+      "group": "Volume 1",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "5",
+      "title": "A Dull Glow in the Midst of Despair",
+      "date": "2010-07-16",
+      "group": "Volume 2",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "6",
+      "title": "The World that the Girl Saw",
+      "date": "2010-07-16",
+      "group": "Volume 2",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "7",
+      "title": "Small Blade",
+      "date": "2010-07-16",
+      "group": "Volume 2",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "8",
+      "title": "Roar",
+      "date": "2010-07-16",
+      "group": "Volume 2",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "9",
+      "title": "The Beating of a Heart Can Be Heard",
+      "date": "2010-07-16",
+      "group": "Volume 2",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "10",
+      "title": "Where's the Left Arm?",
+      "date": "2010-12-09",
+      "group": "Volume 3",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "11",
+      "title": "Response",
+      "date": "2010-12-09",
+      "group": "Volume 3",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "12",
+      "title": "Icon",
+      "date": "2010-12-09",
+      "group": "Volume 3",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "13",
+      "title": "Wound",
+      "date": "2010-12-09",
+      "group": "Volume 3",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "14",
+      "title": "Primitive Desire",
+      "date": "2011-04-08",
+      "group": "Volume 4",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "15",
+      "title": "One by One",
+      "date": "2011-04-08",
+      "group": "Volume 4",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "16",
+      "title": "Necessity",
+      "date": "2011-04-08",
+      "group": "Volume 4",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "17",
+      "title": "Delusions of Strength",
+      "date": "2011-04-08",
+      "group": "Volume 4",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "18",
+      "title": "What Should I Do Now?",
+      "date": "2011-04-08",
+      "group": "Volume 4",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "19",
+      "title": "Still Can't See",
+      "date": "2011-08-09",
+      "group": "Volume 5",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "20",
+      "title": "Special Operations Squad",
+      "date": "2011-08-09",
+      "group": "Volume 5",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "21",
+      "title": "Opening the Gate",
+      "date": "2011-08-09",
+      "group": "Volume 5",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "22",
+      "title": "Long-Distance Enemy Scouting Formation",
+      "date": "2011-08-09",
+      "group": "Volume 5",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "23",
+      "title": "The Female Titan",
+      "date": "2011-12-09",
+      "group": "Volume 6",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "24",
+      "title": "The Titan Forest",
+      "date": "2011-12-09",
+      "group": "Volume 6",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "25",
+      "title": "Bite",
+      "date": "2011-12-09",
+      "group": "Volume 6",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "26",
+      "title": "The Easy Path",
+      "date": "2011-12-09",
+      "group": "Volume 6",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "27",
+      "title": "Erwin Smith",
+      "date": "2012-04-09",
+      "group": "Volume 7",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "28",
+      "title": "Choices and Consequences",
+      "date": "2012-04-09",
+      "group": "Volume 7",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "29",
+      "title": "Crushing Blow",
+      "date": "2012-04-09",
+      "group": "Volume 7",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "30",
+      "title": "Losers",
+      "date": "2012-04-09",
+      "group": "Volume 7",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "31",
+      "title": "Grin",
+      "date": "2012-08-09",
+      "group": "Volume 8",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "32",
+      "title": "Mercy",
+      "date": "2012-08-09",
+      "group": "Volume 8",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "33",
+      "title": "Wall",
+      "date": "2012-08-09",
+      "group": "Volume 8",
+      "s": 1,
+      "summary": ""
+    },
+    {
+      "id": "34",
+      "title": "Soldiers Dance",
+      "date": "2012-08-09",
+      "group": "Volume 8",
+      "s": 2,
+      "summary": ""
+    },
+    {
+      "id": "35",
+      "title": "The Beast Titan",
+      "date": "2012-12-07",
+      "group": "Volume 9",
+      "s": 2,
+      "summary": ""
+    },
+    {
+      "id": "36",
+      "title": "I'm Home",
+      "date": "2012-12-07",
+      "group": "Volume 9",
+      "s": 2,
+      "summary": ""
+    },
+    {
+      "id": "37",
+      "title": "Southwestward",
+      "date": "2012-12-07",
+      "group": "Volume 9",
+      "s": 2,
+      "summary": ""
+    },
+    {
+      "id": "38",
+      "title": "Utgard Castle",
+      "date": "2012-12-07",
+      "group": "Volume 9",
+      "s": 2,
+      "summary": ""
+    },
+    {
+      "id": "39",
+      "title": "Soldier",
+      "date": "2013-04-09",
+      "group": "Volume 10",
+      "s": 2,
+      "summary": ""
+    },
+    {
+      "id": "40",
+      "title": "Ymir",
+      "date": "2013-04-09",
+      "group": "Volume 10",
+      "s": 2,
+      "summary": ""
+    },
+    {
+      "id": "41",
+      "title": "Historia",
+      "date": "2013-04-09",
+      "group": "Volume 10",
+      "s": 2,
+      "summary": ""
+    },
+    {
+      "id": "42",
+      "title": "Warrior",
+      "date": "2013-04-09",
+      "group": "Volume 10",
+      "s": 2,
+      "summary": ""
+    },
+    {
+      "id": "43",
+      "title": "The Armored Titan",
+      "date": "2013-08-09",
+      "group": "Volume 11",
+      "s": 2,
+      "summary": ""
+    },
+    {
+      "id": "44",
+      "title": "Strike, Throw, Submit",
+      "date": "2013-08-09",
+      "group": "Volume 11",
+      "s": 2,
+      "summary": ""
+    },
+    {
+      "id": "45",
+      "title": "The Hunters",
+      "date": "2013-08-09",
+      "group": "Volume 11",
+      "s": 2,
+      "summary": ""
+    },
+    {
+      "id": "46",
+      "title": "Opening",
+      "date": "2013-08-09",
+      "group": "Volume 11",
+      "s": 2,
+      "summary": ""
+    },
+    {
+      "id": "47",
+      "title": "Children",
+      "date": "2013-12-09",
+      "group": "Volume 12",
+      "s": 2,
+      "summary": ""
+    },
+    {
+      "id": "48",
+      "title": "Someone",
+      "date": "2013-12-09",
+      "group": "Volume 12",
+      "s": 2,
+      "summary": ""
+    },
+    {
+      "id": "49",
+      "title": "Charge",
+      "date": "2013-12-09",
+      "group": "Volume 12",
+      "s": 2,
+      "summary": ""
+    },
+    {
+      "id": "50",
+      "title": "Scream",
+      "date": "2013-12-09",
+      "group": "Volume 12",
+      "s": 2,
+      "summary": ""
+    },
+    {
+      "id": "51",
+      "title": "Squad Levi",
+      "date": "2014-04-09",
+      "group": "Volume 13",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "52",
+      "title": "Krista Lenz",
+      "date": "2014-04-09",
+      "group": "Volume 13",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "53",
+      "title": "Smoke Signal",
+      "date": "2014-04-09",
+      "group": "Volume 13",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "54",
+      "title": "Location of the Counterattack",
+      "date": "2014-04-09",
+      "group": "Volume 13",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "55",
+      "title": "Pain",
+      "date": "2014-08-08",
+      "group": "Volume 14",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "56",
+      "title": "Actors",
+      "date": "2014-08-08",
+      "group": "Volume 14",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "57",
+      "title": "Kenny the Ripper",
+      "date": "2014-08-08",
+      "group": "Volume 14",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "58",
+      "title": "Gunshots",
+      "date": "2014-08-08",
+      "group": "Volume 14",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "59",
+      "title": "Soul of a Heretic",
+      "date": "2014-12-09",
+      "group": "Volume 15",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "60",
+      "title": "Trust",
+      "date": "2014-12-09",
+      "group": "Volume 15",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "61",
+      "title": "Reply",
+      "date": "2014-12-09",
+      "group": "Volume 15",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "62",
+      "title": "Sin",
+      "date": "2014-12-09",
+      "group": "Volume 15",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "63",
+      "title": "Chains",
+      "date": "2015-04-09",
+      "group": "Volume 16",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "64",
+      "title": "Welcome Party",
+      "date": "2015-04-09",
+      "group": "Volume 16",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "65",
+      "title": "Dreams and Curses",
+      "date": "2015-04-09",
+      "group": "Volume 16",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "66",
+      "title": "Wish",
+      "date": "2015-04-09",
+      "group": "Volume 16",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "67",
+      "title": "Outside the Walls of Orvud District",
+      "date": "2015-08-07",
+      "group": "Volume 17",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "68",
+      "title": "Ruler of the Walls",
+      "date": "2015-08-07",
+      "group": "Volume 17",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "69",
+      "title": "Friends",
+      "date": "2015-08-07",
+      "group": "Volume 17",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "70",
+      "title": "A Dream I Once Had",
+      "date": "2015-08-07",
+      "group": "Volume 17",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "71",
+      "title": "Bystander",
+      "date": "2015-12-09",
+      "group": "Volume 18",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "72",
+      "title": "Night of the Battle to Retake the Wall",
+      "date": "2015-12-09",
+      "group": "Volume 18",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "73",
+      "title": "The Town Where Everything Began",
+      "date": "2015-12-09",
+      "group": "Volume 18",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "74",
+      "title": "Mission Objectives",
+      "date": "2015-12-09",
+      "group": "Volume 18",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "75",
+      "title": "War on Two Fronts",
+      "date": "2016-04-08",
+      "group": "Volume 19",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "76",
+      "title": "The Thunder Spears",
+      "date": "2016-04-08",
+      "group": "Volume 19",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "77",
+      "title": "The World They Saw",
+      "date": "2016-04-08",
+      "group": "Volume 19",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "78",
+      "title": "Descent",
+      "date": "2016-04-08",
+      "group": "Volume 19",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "79",
+      "title": "Perfect Game",
+      "date": "2016-08-09",
+      "group": "Volume 20",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "80",
+      "title": "The Unknown Soldiers",
+      "date": "2016-08-09",
+      "group": "Volume 20",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "81",
+      "title": "Promise",
+      "date": "2016-08-09",
+      "group": "Volume 20",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "82",
+      "title": "Hero",
+      "date": "2016-08-09",
+      "group": "Volume 20",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "83",
+      "title": "Cleaver",
+      "date": "2016-12-09",
+      "group": "Volume 21",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "84",
+      "title": "Midnight Sun",
+      "date": "2016-12-09",
+      "group": "Volume 21",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "85",
+      "title": "The Basement",
+      "date": "2016-12-09",
+      "group": "Volume 21",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "86",
+      "title": "That Day",
+      "date": "2016-12-09",
+      "group": "Volume 21",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "87",
+      "title": "Borderline",
+      "date": "2017-04-07",
+      "group": "Volume 22",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "88",
+      "title": "The Attack Titan",
+      "date": "2017-04-07",
+      "group": "Volume 22",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "89",
+      "title": "Meeting",
+      "date": "2017-04-07",
+      "group": "Volume 22",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "90",
+      "title": "To the Other Side of the Wall",
+      "date": "2017-04-07",
+      "group": "Volume 22",
+      "s": 3,
+      "summary": ""
+    },
+    {
+      "id": "91",
+      "title": "The Other Side of the Ocean",
+      "date": "2017-08-09",
+      "group": "Volume 23",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "92",
+      "title": "Marley's Soldiers",
+      "date": "2017-08-09",
+      "group": "Volume 23",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "93",
+      "title": "Midnight Train",
+      "date": "2017-08-09",
+      "group": "Volume 23",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "94",
+      "title": "The Boy Inside the Walls",
+      "date": "2017-08-09",
+      "group": "Volume 23",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "95",
+      "title": "Liar",
+      "date": "2017-12-08",
+      "group": "Volume 24",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "96",
+      "title": "The Door of Hope",
+      "date": "2017-12-08",
+      "group": "Volume 24",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "97",
+      "title": "From One Hand to Another",
+      "date": "2017-12-08",
+      "group": "Volume 24",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "98",
+      "title": "Good to See",
+      "date": "2017-12-08",
+      "group": "Volume 24",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "99",
+      "title": "Guilty Shadow",
+      "date": "2018-04-09",
+      "group": "Volume 25",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "100",
+      "title": "Declaration of War",
+      "date": "2018-04-09",
+      "group": "Volume 25",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "101",
+      "title": "The War Hammer Titan",
+      "date": "2018-04-09",
+      "group": "Volume 25",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "102",
+      "title": "Too Little, Too Late",
+      "date": "2018-04-09",
+      "group": "Volume 25",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "103",
+      "title": "Assault",
+      "date": "2018-08-09",
+      "group": "Volume 26",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "104",
+      "title": "Victors",
+      "date": "2018-08-09",
+      "group": "Volume 26",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "105",
+      "title": "Assassin's Bullet",
+      "date": "2018-08-09",
+      "group": "Volume 26",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "106",
+      "title": "Brave Volunteers",
+      "date": "2018-08-09",
+      "group": "Volume 26",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "107",
+      "title": "Visitor",
+      "date": "2018-12-07",
+      "group": "Volume 27",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "108",
+      "title": "A Sound Argument",
+      "date": "2018-12-07",
+      "group": "Volume 27",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "109",
+      "title": "Guides",
+      "date": "2018-12-07",
+      "group": "Volume 27",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "110",
+      "title": "Counterfeit",
+      "date": "2018-12-07",
+      "group": "Volume 27",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "111",
+      "title": "Children of the Forest",
+      "date": "2019-04-09",
+      "group": "Volume 28",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "112",
+      "title": "Ignorance",
+      "date": "2019-04-09",
+      "group": "Volume 28",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "113",
+      "title": "Savagery",
+      "date": "2019-04-09",
+      "group": "Volume 28",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "114",
+      "title": "Sole Salvation",
+      "date": "2019-04-09",
+      "group": "Volume 28",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "115",
+      "title": "Support",
+      "date": "2019-08-09",
+      "group": "Volume 29",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "116",
+      "title": "Above and Below",
+      "date": "2019-08-09",
+      "group": "Volume 29",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "117",
+      "title": "Judgment",
+      "date": "2019-08-09",
+      "group": "Volume 29",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "118",
+      "title": "Sneak Attack",
+      "date": "2019-08-09",
+      "group": "Volume 29",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "119",
+      "title": "Two Brothers",
+      "date": "2019-12-09",
+      "group": "Volume 30",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "120",
+      "title": "A Fleeting Moment",
+      "date": "2019-12-09",
+      "group": "Volume 30",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "121",
+      "title": "Memories of the Future",
+      "date": "2019-12-09",
+      "group": "Volume 30",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "122",
+      "title": "From You, 2,000 Years Ago",
+      "date": "2019-12-09",
+      "group": "Volume 30",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "123",
+      "title": "Island Devils",
+      "date": "2020-04-09",
+      "group": "Volume 31",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "124",
+      "title": "Thaw",
+      "date": "2020-04-09",
+      "group": "Volume 31",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "125",
+      "title": "Sunset",
+      "date": "2020-04-09",
+      "group": "Volume 31",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "126",
+      "title": "Pride",
+      "date": "2020-04-09",
+      "group": "Volume 31",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "127",
+      "title": "Night of the End",
+      "date": "2020-09-09",
+      "group": "Volume 32",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "128",
+      "title": "Traitor",
+      "date": "2020-09-09",
+      "group": "Volume 32",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "129",
+      "title": "Retrospective",
+      "date": "2020-09-09",
+      "group": "Volume 32",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "130",
+      "title": "The Dawn of Humanity",
+      "date": "2020-09-09",
+      "group": "Volume 32",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "131",
+      "title": "The Rumbling",
+      "date": "2021-01-08",
+      "group": "Volume 33",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "132",
+      "title": "The Wings of Freedom",
+      "date": "2021-01-08",
+      "group": "Volume 33",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "133",
+      "title": "Sinners",
+      "date": "2021-01-08",
+      "group": "Volume 33",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "134",
+      "title": "In the Depths of Despair",
+      "date": "2021-01-08",
+      "group": "Volume 33",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "135",
+      "title": "The Battle of Heaven and Earth",
+      "date": "2021-06-09",
+      "group": "Volume 34",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "136",
+      "title": "Dedicate Your Heart",
+      "date": "2021-06-09",
+      "group": "Volume 34",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "137",
+      "title": "Titans",
+      "date": "2021-06-09",
+      "group": "Volume 34",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "138",
+      "title": "A Long Dream",
+      "date": "2021-06-09",
+      "group": "Volume 34",
+      "s": 4,
+      "summary": ""
+    },
+    {
+      "id": "139",
+      "title": "Toward the Tree on That Hill",
+      "date": "2021-06-09",
+      "group": "Volume 34",
+      "s": 4,
+      "summary": ""
+    }
+  ]
+}

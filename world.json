@@ -1,0 +1,495 @@
+{
+  "locations": [
+    {
+      "name": "Paradis Island",
+      "s": 1,
+      "x": 70,
+      "y": 43,
+      "intro": "Island containing the walled territories; its isolation shapes the early story.",
+      "source": "Anime S3 ep. 57–59",
+      "people": []
+    },
+    {
+      "name": "Wall Maria",
+      "s": 1,
+      "x": 79,
+      "y": 43,
+      "intro": "Outermost of the three concentric defensive walls.",
+      "source": "Anime S1 ep. 1–2",
+      "people": []
+    },
+    {
+      "name": "Wall Rose",
+      "s": 1,
+      "x": 77,
+      "y": 34,
+      "intro": "Middle defensive wall. The retreat from Maria brings refugees into its territory.",
+      "source": "Anime S1 ep. 2",
+      "people": []
+    },
+    {
+      "name": "Wall Sina",
+      "s": 1,
+      "x": 72,
+      "y": 38,
+      "intro": "Inner wall protecting the capital and privileged interior districts.",
+      "source": "Anime S1 ep. 23",
+      "people": []
+    },
+    {
+      "name": "Shiganshina",
+      "s": 1,
+      "x": 70,
+      "y": 59,
+      "intro": "Southern district of Wall Maria; home of Eren, Mikasa and Armin.",
+      "source": "Anime S1 ep. 1",
+      "people": []
+    },
+    {
+      "name": "Trost District",
+      "s": 1,
+      "x": 70,
+      "y": 54,
+      "intro": "Southern district of Wall Rose; setting of the first major counterattack.",
+      "source": "Anime S1 ep. 5–13",
+      "people": []
+    },
+    {
+      "name": "Stohess District",
+      "s": 1,
+      "x": 74,
+      "y": 43,
+      "intro": "Eastern district of Wall Sina; site of an intense pursuit.",
+      "source": "Anime S1 ep. 23–25",
+      "people": []
+    },
+    {
+      "name": "Underground City",
+      "s": 1,
+      "x": 70,
+      "y": 43,
+      "intro": "A settlement beneath the capital, where poverty and scarcity shape life.",
+      "source": "No Regrets OVA",
+      "people": []
+    },
+    {
+      "name": "Marley",
+      "s": 3,
+      "x": 26,
+      "y": 42,
+      "intro": "Continental power across the sea from Paradis.",
+      "source": "Anime S3 ep. 57–58",
+      "people": []
+    },
+    {
+      "name": "Liberio",
+      "s": 4,
+      "x": 31,
+      "y": 58,
+      "intro": "Marleyan internment zone, home to several Warrior candidates.",
+      "source": "Anime S4 ep. 61–66",
+      "people": []
+    },
+    {
+      "name": "Fort Slava",
+      "s": 4,
+      "x": 19,
+      "y": 27,
+      "intro": "Fortified position contested at the start of the Final Season.",
+      "source": "Anime S4 ep. 60",
+      "people": []
+    },
+    {
+      "name": "Ocean",
+      "s": 3,
+      "x": 49,
+      "y": 54,
+      "intro": "Waterway separating the island from the continental world.",
+      "source": "Anime S3 ep. 59",
+      "people": []
+    }
+  ],
+  "timeline": [
+    {
+      "name": "Origin of Titans",
+      "era": "Ancient era",
+      "date": "Around 2,000 years before the main story",
+      "s": 4,
+      "intro": "Ymir Fritz acquires the primordial Titan power. After her death, her daughters inherit it.",
+      "place": "Ancient Eldia",
+      "source": "Ch. 122; ep. 80",
+      "people": []
+    },
+    {
+      "name": "Great Titan War",
+      "era": "Ancient era",
+      "date": "Before 743",
+      "s": 3,
+      "intro": "Conflict among noble houses over the Nine Titans ends with Marley gaining control of most of them.",
+      "place": "Marley",
+      "source": "Ch. 86, 99",
+      "people": []
+    },
+    {
+      "name": "Creation of the Walls",
+      "era": "Ancient era",
+      "date": "c. 743",
+      "s": 3,
+      "intro": "King Karl Fritz retreats to Paradis and forms the three walls under a vow renouncing war.",
+      "place": "Paradis Island",
+      "source": "Ch. 86, 99",
+      "people": []
+    },
+    {
+      "name": "Fall of Shiganshina",
+      "era": "Within the walls",
+      "date": "845",
+      "s": 1,
+      "intro": "A breach in Wall Maria forces survivors to flee inward.",
+      "place": "Shiganshina",
+      "source": "Ep. 1–2",
+      "people": []
+    },
+    {
+      "name": "Battle of Trost",
+      "era": "Within the walls",
+      "date": "850",
+      "s": 1,
+      "intro": "Cadets and soldiers defend Trost after a breach threatens Wall Rose.",
+      "place": "Trost District",
+      "source": "Ep. 5–13",
+      "people": []
+    },
+    {
+      "name": "57th Expedition",
+      "era": "Within the walls",
+      "date": "850",
+      "s": 1,
+      "intro": "The Survey Corps encounters a highly intelligent Titan beyond the walls.",
+      "place": "Paradis Island",
+      "source": "Ep. 17–22",
+      "people": []
+    },
+    {
+      "name": "Return to Shiganshina",
+      "era": "Within the walls",
+      "date": "850",
+      "s": 3,
+      "intro": "The Scouts launch a mission to reclaim the lost district and reach the basement.",
+      "place": "Shiganshina",
+      "source": "Ep. 50–55",
+      "people": []
+    },
+    {
+      "name": "Basement revelations",
+      "era": "Within the walls",
+      "date": "850",
+      "s": 3,
+      "intro": "Records in the basement overturn the inhabitants’ understanding of the world.",
+      "place": "Shiganshina",
+      "source": "Ep. 56–58",
+      "people": []
+    },
+    {
+      "name": "The ocean",
+      "era": "Within the walls",
+      "date": "851",
+      "s": 3,
+      "intro": "Survivors at last reach the coast.",
+      "place": "Ocean",
+      "source": "Ep. 59",
+      "people": []
+    },
+    {
+      "name": "Marley arc",
+      "era": "Beyond the walls",
+      "date": "854",
+      "s": 4,
+      "intro": "A military conflict ends and the Warriors return to Liberio, where an international gathering changes the war.",
+      "place": "Liberio",
+      "source": "Ep. 60–67",
+      "people": []
+    },
+    {
+      "name": "War for Paradis",
+      "era": "Beyond the walls",
+      "date": "854",
+      "s": 4,
+      "intro": "Marley attacks Paradis as competing agendas converge.",
+      "place": "Shiganshina",
+      "source": "Ep. 76–79",
+      "people": []
+    },
+    {
+      "name": "The Rumbling",
+      "era": "Beyond the walls",
+      "date": "854",
+      "s": 4,
+      "intro": "Eren frees the enormous Titans within the walls. A coalition tries to stop the catastrophe.",
+      "place": "Paradis Island",
+      "source": "Ep. 80–94",
+      "people": []
+    },
+    {
+      "name": "Aftermath",
+      "era": "Beyond the walls",
+      "date": "857 and later",
+      "s": 4,
+      "intro": "Survivors pursue diplomacy while the island militarizes and the epilogue looks toward the future.",
+      "place": "Paradis Island",
+      "source": "Ch. 139",
+      "people": []
+    }
+  ],
+  "lore": [
+    {
+      "name": "Paths",
+      "s": 4,
+      "kind": "Canon",
+      "intro": "An invisible network connecting Subjects of Ymir across time and space. Titan bodies and memories are transmitted through it.",
+      "source": "Ep. 80",
+      "people": []
+    },
+    {
+      "name": "Coordinate",
+      "s": 2,
+      "kind": "Canon",
+      "intro": "The central point of the Paths, associated with the Founding Titan's authority over other Titans.",
+      "source": "Ep. 37",
+      "people": []
+    },
+    {
+      "name": "Ymir Fritz",
+      "s": 4,
+      "kind": "Canon",
+      "intro": "The first person to gain Titan power; her descendants inherit its consequences.",
+      "source": "Ch. 122",
+      "people": []
+    },
+    {
+      "name": "Eldia",
+      "s": 3,
+      "kind": "Canon",
+      "intro": "An ancient empire and its surviving peoples, whose history is contested by rival governments.",
+      "source": "Ep. 57–58",
+      "people": []
+    },
+    {
+      "name": "Marley",
+      "s": 3,
+      "kind": "Canon",
+      "intro": "A mainland power that weaponizes Titan inheritance while persecuting Subjects of Ymir.",
+      "source": "Ep. 57–58",
+      "people": []
+    },
+    {
+      "name": "Subjects of Ymir",
+      "s": 3,
+      "kind": "Canon",
+      "intro": "Descendants of Ymir linked through the Paths, capable of being transformed into Titans.",
+      "source": "Ep. 57–58",
+      "people": []
+    },
+    {
+      "name": "Pure Titans",
+      "s": 1,
+      "kind": "Canon",
+      "intro": "Ordinary Titans generally behave instinctively. The nape is their critical point of vulnerability.",
+      "source": "Ep. 4–13",
+      "people": []
+    },
+    {
+      "name": "Abnormal Titans",
+      "s": 1,
+      "kind": "Canon",
+      "intro": "Titans displaying unusual movement or priorities that make standard tactics unreliable.",
+      "source": "Ep. 17",
+      "people": []
+    },
+    {
+      "name": "Titan inheritance",
+      "s": 3,
+      "kind": "Canon",
+      "intro": "A Pure Titan that consumes a current shifter can inherit a power. If the holder dies without succession, the power passes to a newborn Subject of Ymir.",
+      "source": "Ep. 58",
+      "people": []
+    },
+    {
+      "name": "Titan regeneration",
+      "s": 1,
+      "kind": "Canon",
+      "intro": "Titans repair injuries with steam-like emissions. Regeneration can be impaired by fatigue.",
+      "source": "Ep. 8–13",
+      "people": []
+    },
+    {
+      "name": "Curse of Ymir",
+      "s": 3,
+      "kind": "Canon",
+      "intro": "An inheritor of one of the Nine Titans has a lifespan limited to thirteen years after inheritance.",
+      "source": "Ep. 58",
+      "people": []
+    },
+    {
+      "name": "Royal blood",
+      "s": 3,
+      "kind": "Canon",
+      "intro": "The Fritz and Reiss lineage can access particular powers of the Founder; Karl Fritz's vow restrains royal inheritors.",
+      "source": "Ep. 43–44, 58",
+      "people": []
+    },
+    {
+      "name": "Ackerman clan",
+      "s": 3,
+      "kind": "Canon",
+      "intro": "A persecuted lineage known for extraordinary combat ability and resistance to the Founder's memory alteration.",
+      "source": "Ep. 47",
+      "people": []
+    },
+    {
+      "name": "ODM gear",
+      "s": 1,
+      "kind": "Technology",
+      "intro": "Gas-powered harness and grappling mechanisms give soldiers mobility around tall targets and buildings.",
+      "source": "Ep. 3–4",
+      "people": []
+    },
+    {
+      "name": "Thunder Spears",
+      "s": 3,
+      "kind": "Technology",
+      "intro": "Explosive lances developed by the military to overcome heavily armored foes.",
+      "source": "Ep. 51",
+      "people": []
+    },
+    {
+      "name": "Titan hardening",
+      "s": 1,
+      "kind": "Canon",
+      "intro": "Certain Titans can form dense protective material. Its strength and coverage vary by form.",
+      "source": "Ep. 24–25",
+      "people": []
+    },
+    {
+      "name": "Political factions",
+      "s": 1,
+      "kind": "Canon",
+      "intro": "Military divisions and civil authorities hold competing priorities within the walls.",
+      "source": "Ep. 14",
+      "people": []
+    },
+    {
+      "name": "Freedom",
+      "s": 1,
+      "kind": "Interpretation",
+      "intro": "The walls give physical shape to the tension between security and freedom.",
+      "source": "Ep. 1; theme",
+      "people": []
+    },
+    {
+      "name": "Morality",
+      "s": 1,
+      "kind": "Interpretation",
+      "intro": "The series repeatedly tests individual convictions through collective survival dilemmas.",
+      "source": "Ep. 14; theme",
+      "people": []
+    },
+    {
+      "name": "Determinism",
+      "s": 4,
+      "kind": "Interpretation",
+      "intro": "Knowledge of future memories raises questions about agency and inevitability.",
+      "source": "Ep. 79; Ch. 130",
+      "people": []
+    },
+    {
+      "name": "Cycles of conflict",
+      "s": 3,
+      "kind": "Interpretation",
+      "intro": "Competing inherited histories can perpetuate fear and revenge between communities.",
+      "source": "Ep. 57–58; theme",
+      "people": []
+    }
+  ],
+  "factions": [
+    {
+      "name": "Survey Corps",
+      "s": 1,
+      "intro": "Explores beyond the walls and investigates Titans despite severe losses.",
+      "people": [
+        "Erwin Smith",
+        "Levi Ackerman",
+        "Hange Zoe",
+        "Eren Yeager"
+      ],
+      "source": "Ep. 1, 14, 17"
+    },
+    {
+      "name": "Military Police",
+      "s": 1,
+      "intro": "Maintains order in the interior and serves the monarchy.",
+      "people": [
+        "Annie Leonhart",
+        "Kenny Ackerman"
+      ],
+      "source": "Ep. 23, 39"
+    },
+    {
+      "name": "Garrison Regiment",
+      "s": 1,
+      "intro": "Defends districts and maintains the walls.",
+      "people": [
+        "Hannes",
+        "Dot Pixis"
+      ],
+      "source": "Ep. 5–13"
+    },
+    {
+      "name": "104th Cadet Corps",
+      "s": 1,
+      "intro": "Training unit that produces many central soldiers.",
+      "people": [
+        "Eren Yeager",
+        "Mikasa Ackerman",
+        "Armin Arlert",
+        "Jean Kirstein",
+        "Sasha Blouse",
+        "Connie Springer"
+      ],
+      "source": "Ep. 3–4"
+    },
+    {
+      "name": "Warrior Unit",
+      "s": 4,
+      "intro": "Marley's military program for controlling inherited Titan powers.",
+      "people": [
+        "Reiner Braun",
+        "Annie Leonhart",
+        "Bertholdt Hoover",
+        "Pieck Finger",
+        "Zeke Yeager"
+      ],
+      "source": "Ep. 60–63"
+    },
+    {
+      "name": "Yeagerists",
+      "s": 4,
+      "intro": "Militant movement supporting Eren's strategy for Paradis.",
+      "people": [
+        "Floch Forster",
+        "Eren Yeager"
+      ],
+      "source": "Ep. 71–73"
+    },
+    {
+      "name": "Restorationists",
+      "s": 3,
+      "intro": "Underground group opposed to Marley, aiming to restore Eldia.",
+      "people": [
+        "Grisha Yeager",
+        "Eren Kruger"
+      ],
+      "source": "Ep. 57–58"
+    }
+  ]
+}

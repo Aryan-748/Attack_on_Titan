@@ -1,0 +1,1332 @@
+[
+  {
+    "name": "Eren Yeager",
+    "faction": "Survey Corps",
+    "role": "Scout",
+    "s": 1,
+    "intro": "An impatient boy from Shiganshina dreams of walking beyond the walls. He takes even a small restriction on his freedom personally.",
+    "skill": "Close combat and relentless endurance",
+    "arc": "War for Paradis",
+    "story": "After sealing Trost, Eren discovers the enemy across the sea. He launches the Rumbling and ultimately dies at Mikasa’s hands.",
+    "status": "Deceased",
+    "source": "Ep. 1, 13, 80 · Ch. 138",
+    "links": [
+      [
+        "Mikasa Ackerman",
+        "Childhood companion",
+        1
+      ],
+      [
+        "Armin Arlert",
+        "Childhood friend",
+        1
+      ],
+      [
+        "Grisha Yeager",
+        "Father",
+        1
+      ],
+      [
+        "Jean Kirstein",
+        "Rival",
+        1
+      ],
+      [
+        "Levi Ackerman",
+        "Captain",
+        1
+      ],
+      [
+        "Zeke Yeager",
+        "Half-brother",
+        3
+      ],
+      [
+        "Lara Tybur",
+        "War Hammer predecessor",
+        4
+      ]
+    ],
+    "side": "Yeagerists"
+  },
+  {
+    "name": "Mikasa Ackerman",
+    "faction": "Survey Corps",
+    "role": "Scout",
+    "s": 1,
+    "intro": "Raised alongside Eren, Mikasa values the safety of the people around her more than recognition. She rarely wastes words.",
+    "skill": "Precision maneuvers and blade work",
+    "arc": "War for Paradis",
+    "story": "Mikasa chooses to stop Eren even as she loves him. After the battle she returns to the hill where they played as children.",
+    "status": "Survives the battle, dies years later",
+    "source": "Ep. 6, 7 · Ch. 138–139",
+    "links": [
+      [
+        "Eren Yeager",
+        "Childhood companion",
+        1
+      ],
+      [
+        "Armin Arlert",
+        "Friend",
+        1
+      ],
+      [
+        "Levi Ackerman",
+        "Shared lineage",
+        3
+      ],
+      [
+        "Annie Leonhart",
+        "Combat rival",
+        1
+      ]
+    ],
+    "side": "Alliance"
+  },
+  {
+    "name": "Armin Arlert",
+    "faction": "Survey Corps",
+    "role": "Commander",
+    "s": 1,
+    "intro": "A book about distant landscapes gives this soft-spoken child of Shiganshina a reason to look beyond his fears.",
+    "skill": "Strategic inference and negotiation",
+    "arc": "Return to Shiganshina",
+    "story": "His plan at Shiganshina costs him almost everything. He inherits the Colossal Titan and later leads the Scouts into peace talks.",
+    "status": "Alive at the peace mission",
+    "source": "Ep. 10, 54–55 · Ch. 132, 139",
+    "links": [
+      [
+        "Eren Yeager",
+        "Childhood friend",
+        1
+      ],
+      [
+        "Mikasa Ackerman",
+        "Childhood friend",
+        1
+      ],
+      [
+        "Bertholdt Hoover",
+        "Colossal predecessor",
+        3
+      ],
+      [
+        "Hange Zoe",
+        "Previous commander",
+        4
+      ],
+      [
+        "Annie Leonhart",
+        "Confidante",
+        4
+      ]
+    ],
+    "side": "Alliance"
+  },
+  {
+    "name": "Levi Ackerman",
+    "faction": "Survey Corps",
+    "role": "Captain",
+    "s": 1,
+    "intro": "A blunt captain with exacting standards, Levi is as meticulous about cleanliness as he is about field discipline.",
+    "skill": "High-speed rotational cuts and squad command",
+    "arc": "Return to Shiganshina",
+    "story": "Forced to choose between Erwin and Armin, Levi lets his commander rest. His promise to confront the Beast Titan lasts into the final battle.",
+    "status": "Alive after the Rumbling",
+    "source": "Ep. 19, 54–55 · Ch. 137, 139",
+    "links": [
+      [
+        "Erwin Smith",
+        "Commander",
+        1
+      ],
+      [
+        "Hange Zoe",
+        "Colleague",
+        1
+      ],
+      [
+        "Kenny Ackerman",
+        "Uncle and mentor",
+        3
+      ],
+      [
+        "Zeke Yeager",
+        "Adversary",
+        3
+      ],
+      [
+        "Petra Ral",
+        "Squad member",
+        1
+      ]
+    ],
+    "side": "Alliance"
+  },
+  {
+    "name": "Erwin Smith",
+    "faction": "Survey Corps",
+    "role": "Commander",
+    "s": 1,
+    "intro": "The commander treats every expedition as a chance to test what humanity thinks it knows. His calm manner masks a deeply personal question.",
+    "skill": "Long-range reconnaissance and strategic deception",
+    "arc": "Return to Shiganshina",
+    "story": "After overturning the royal government, Erwin gives up his chance to see the basement and leads a charge into the Beast Titan’s barrage.",
+    "status": "Deceased",
+    "source": "Ep. 20, 42, 53–55",
+    "links": [
+      [
+        "Levi Ackerman",
+        "Captain",
+        1
+      ],
+      [
+        "Hange Zoe",
+        "Successor",
+        3
+      ],
+      [
+        "Keith Shadis",
+        "Former commander",
+        3
+      ],
+      [
+        "Floch Forster",
+        "Recruit",
+        3
+      ]
+    ],
+    "side": "Paradis"
+  },
+  {
+    "name": "Hange Zoe",
+    "faction": "Survey Corps",
+    "role": "Commander",
+    "s": 1,
+    "intro": "An exuberant researcher turns unsettling encounters with Titans into experiments, often testing the patience of fellow Scouts.",
+    "skill": "Field experiments and weapons development",
+    "arc": "War for Paradis",
+    "story": "Taking command after Erwin, Hange works with old enemies to stop the Rumbling and buys the flying boat time to depart.",
+    "status": "Deceased",
+    "source": "Ep. 15, 55 · Ch. 132",
+    "links": [
+      [
+        "Erwin Smith",
+        "Previous commander",
+        3
+      ],
+      [
+        "Levi Ackerman",
+        "Colleague",
+        1
+      ],
+      [
+        "Armin Arlert",
+        "Successor",
+        4
+      ],
+      [
+        "Moblit Berner",
+        "Assistant",
+        2
+      ]
+    ],
+    "side": "Alliance"
+  },
+  {
+    "name": "Reiner Braun",
+    "faction": "Warrior Unit",
+    "role": "Warrior",
+    "s": 1,
+    "intro": "A broad-shouldered recruit from a remote village, Reiner earns trust by helping classmates through exhausting drills.",
+    "skill": "Physical resilience and protective tactics",
+    "arc": "Marley",
+    "story": "The Armored Titan’s mission fractures his sense of self. Returning to Liberio, he finds a reason to keep living in the next generation of candidates.",
+    "status": "Alive at the peace mission",
+    "source": "Ep. 31, 62, 64 · Ch. 139",
+    "links": [
+      [
+        "Bertholdt Hoover",
+        "Childhood companion",
+        1
+      ],
+      [
+        "Annie Leonhart",
+        "Fellow Warrior",
+        2
+      ],
+      [
+        "Marcel Galliard",
+        "Teammate",
+        4
+      ],
+      [
+        "Gabi Braun",
+        "Cousin",
+        4
+      ],
+      [
+        "Eren Yeager",
+        "Adversary",
+        2
+      ]
+    ],
+    "side": "Alliance"
+  },
+  {
+    "name": "Annie Leonhart",
+    "faction": "Warrior Unit",
+    "role": "Warrior",
+    "s": 1,
+    "intro": "Detached from most of her classmates, Annie finds it easier to communicate through sparring than small talk.",
+    "skill": "Throws, counters and low kicks",
+    "arc": "Female Titan",
+    "story": "Cornered in Stohess, the Female Titan seals herself inside crystal. After emerging she fights beside former enemies to reach her father.",
+    "status": "Alive at the peace mission",
+    "source": "Ep. 23–25, 81–82 · Ch. 139",
+    "links": [
+      [
+        "Eren Yeager",
+        "Sparring partner",
+        1
+      ],
+      [
+        "Armin Arlert",
+        "Confidant",
+        4
+      ],
+      [
+        "Reiner Braun",
+        "Fellow Warrior",
+        2
+      ],
+      [
+        "Marco Bott",
+        "Victim of the mission",
+        3
+      ]
+    ],
+    "side": "Alliance"
+  },
+  {
+    "name": "Bertholdt Hoover",
+    "faction": "Warrior Unit",
+    "role": "Warrior",
+    "s": 1,
+    "intro": "A quiet, talented recruit usually lets Reiner take the lead. His reluctance to act can disguise how much he notices.",
+    "skill": "Technical precision under pressure",
+    "arc": "Return to Shiganshina",
+    "story": "At Shiganshina the Colossal Titan commits to a decision of his own. Armin’s diversion leaves him open to Eren’s attack.",
+    "status": "Deceased",
+    "source": "Ep. 31, 52, 54–55",
+    "links": [
+      [
+        "Reiner Braun",
+        "Childhood companion",
+        1
+      ],
+      [
+        "Annie Leonhart",
+        "Romantic interest",
+        2
+      ],
+      [
+        "Armin Arlert",
+        "Colossal successor",
+        3
+      ]
+    ],
+    "side": "Marley"
+  },
+  {
+    "name": "Zeke Yeager",
+    "faction": "Warrior Unit",
+    "role": "War Chief",
+    "s": 2,
+    "intro": "A calculating tactician with a dry sense of humor, Zeke treats a battlefield like a puzzle to solve at a distance.",
+    "skill": "Long-range throwing and tactical planning",
+    "arc": "War for Paradis",
+    "story": "He seeks to end the birth of Subjects of Ymir. A conversation with Armin in Paths changes what he sees in the ordinary moments of life.",
+    "status": "Deceased",
+    "source": "Ep. 26, 74, 79 · Ch. 137",
+    "links": [
+      [
+        "Eren Yeager",
+        "Half-brother",
+        3
+      ],
+      [
+        "Grisha Yeager",
+        "Father",
+        3
+      ],
+      [
+        "Dina Fritz",
+        "Mother",
+        3
+      ],
+      [
+        "Tom Ksaver",
+        "Mentor and Beast predecessor",
+        4
+      ],
+      [
+        "Levi Ackerman",
+        "Adversary",
+        3
+      ]
+    ],
+    "side": "Volunteers"
+  },
+  {
+    "name": "Historia Reiss",
+    "faction": "Reiss family",
+    "role": "Queen",
+    "s": 1,
+    "intro": "A diligent cadet goes out of her way to help others, sometimes at considerable risk to herself.",
+    "skill": "Horsemanship and public leadership",
+    "arc": "Uprising",
+    "story": "She refuses to consume Eren at her father’s request. After taking the throne she directs resources toward children without homes.",
+    "status": "Alive after the Rumbling",
+    "source": "Ep. 30, 44–46 · Ch. 139",
+    "links": [
+      [
+        "Ymir",
+        "Closest companion",
+        1
+      ],
+      [
+        "Rod Reiss",
+        "Father",
+        3
+      ],
+      [
+        "Frieda Reiss",
+        "Half-sister",
+        3
+      ],
+      [
+        "Eren Yeager",
+        "Ally",
+        3
+      ]
+    ],
+    "side": "Paradis"
+  },
+  {
+    "name": "Ymir",
+    "faction": "Survey Corps",
+    "role": "Scout",
+    "s": 1,
+    "intro": "A sharp-tongued cadet preaches self-interest while quietly watching over a classmate who rarely puts herself first.",
+    "skill": "Agility and improvisation",
+    "arc": "Clash of the Titans",
+    "story": "She reveals her Titan form at Utgard Castle. Knowing what awaits her across the sea, she chooses to return with Reiner and Bertholdt.",
+    "status": "Deceased",
+    "source": "Ep. 29–30, 35–37, 60–62",
+    "links": [
+      [
+        "Historia Reiss",
+        "Closest companion",
+        1
+      ],
+      [
+        "Marcel Galliard",
+        "Jaw predecessor",
+        4
+      ],
+      [
+        "Porco Galliard",
+        "Jaw successor",
+        4
+      ]
+    ],
+    "side": "Independent"
+  },
+  {
+    "name": "Ymir Fritz",
+    "faction": "Royal court",
+    "role": "First Titan",
+    "s": 4,
+    "intro": "An enslaved child in ancient Eldia, Ymir learns to survive by obeying others. Her history lives on in conflicting accounts.",
+    "skill": "Origin of Titan transformation",
+    "arc": "War for Paradis",
+    "story": "After dying to protect the king, she continues shaping Titans in Paths. Mikasa’s final choice allows her to let go.",
+    "status": "Deceased",
+    "source": "Ep. 80 · Ch. 122, 139",
+    "links": [
+      [
+        "Eren Yeager",
+        "Encounter in Paths",
+        4
+      ],
+      [
+        "Mikasa Ackerman",
+        "Witness to her choice",
+        4
+      ]
+    ],
+    "side": "Ancient Eldia"
+  },
+  {
+    "name": "Jean Kirstein",
+    "faction": "Survey Corps",
+    "role": "Scout",
+    "s": 1,
+    "intro": "Pragmatic and outspoken, Jean wants a safe posting in the interior. He has a gift for noticing when others are frightened.",
+    "skill": "Field command and mobility gear",
+    "arc": "Battle of Trost",
+    "story": "Marco’s death pushes him toward the Scouts. Years later he abandons another chance at comfort to join the mission against the Rumbling.",
+    "status": "Alive at the peace mission",
+    "source": "Ep. 8, 16, 84 · Ch. 139",
+    "links": [
+      [
+        "Marco Bott",
+        "Friend",
+        1
+      ],
+      [
+        "Eren Yeager",
+        "Rival",
+        1
+      ],
+      [
+        "Connie Springer",
+        "Comrade",
+        1
+      ],
+      [
+        "Sasha Blouse",
+        "Comrade",
+        1
+      ]
+    ],
+    "side": "Alliance"
+  },
+  {
+    "name": "Connie Springer",
+    "faction": "Survey Corps",
+    "role": "Scout",
+    "s": 1,
+    "intro": "A lively recruit from Ragako brings humor to training and takes pride in representing his village.",
+    "skill": "Fast changes of direction with mobility gear",
+    "arc": "Clash of the Titans",
+    "story": "Finding his mother trapped as a Titan shapes his choices for years. He ultimately refuses to sacrifice Falco to restore her.",
+    "status": "Alive at the peace mission",
+    "source": "Ep. 27, 82–83 · Ch. 139",
+    "links": [
+      [
+        "Sasha Blouse",
+        "Friend",
+        1
+      ],
+      [
+        "Jean Kirstein",
+        "Comrade",
+        1
+      ],
+      [
+        "Falco Grice",
+        "Spared captive",
+        4
+      ]
+    ],
+    "side": "Alliance"
+  },
+  {
+    "name": "Sasha Blouse",
+    "faction": "Survey Corps",
+    "role": "Scout",
+    "s": 1,
+    "intro": "Raised among hunters, Sasha feels most at home in the forest. She sometimes hides her rural accent behind elaborate politeness.",
+    "skill": "Exceptional hearing, archery and marksmanship",
+    "arc": "Clash of the Titans",
+    "story": "Sasha returns home and saves a child with a bow and a single arrow at close range. Her death after Liberio brings two families together.",
+    "status": "Deceased",
+    "source": "Ep. 3, 27, 67, 72",
+    "links": [
+      [
+        "Connie Springer",
+        "Friend",
+        1
+      ],
+      [
+        "Jean Kirstein",
+        "Comrade",
+        1
+      ],
+      [
+        "Gabi Braun",
+        "Killed by",
+        4
+      ],
+      [
+        "Kaya",
+        "Rescued child",
+        2
+      ],
+      [
+        "Niccolo",
+        "Close friend",
+        4
+      ]
+    ],
+    "side": "Paradis"
+  },
+  {
+    "name": "Grisha Yeager",
+    "faction": "Restorationists",
+    "role": "Physician",
+    "s": 1,
+    "intro": "A traveling doctor settles in Shiganshina. His work earns the trust of his neighbors, though his own past remains private.",
+    "skill": "Medicine and clandestine organizing",
+    "arc": "Return to Shiganshina",
+    "story": "Exiled from Marley, Grisha takes the Attack Titan to the island. He seizes the Founder from Frieda and passes both powers to Eren.",
+    "status": "Deceased",
+    "source": "Ep. 48, 56–58, 79",
+    "links": [
+      [
+        "Eren Yeager",
+        "Son",
+        1
+      ],
+      [
+        "Zeke Yeager",
+        "Son",
+        3
+      ],
+      [
+        "Carla Yeager",
+        "Wife",
+        1
+      ],
+      [
+        "Dina Fritz",
+        "First wife",
+        3
+      ],
+      [
+        "Eren Kruger",
+        "Attack predecessor",
+        3
+      ],
+      [
+        "Frieda Reiss",
+        "Founding predecessor",
+        3
+      ]
+    ],
+    "side": "Restorationists"
+  },
+  {
+    "name": "Gabi Braun",
+    "faction": "Warrior Unit",
+    "role": "Candidate",
+    "s": 4,
+    "intro": "An ambitious young candidate from Liberio sees success in battle as the best way to protect her family.",
+    "skill": "Marksmanship and battlefield deception",
+    "arc": "Marley",
+    "story": "After killing Sasha, Gabi lives among the people she was taught to hate. She eventually saves the same child Sasha once protected.",
+    "status": "Alive after the Rumbling",
+    "source": "Ep. 60, 67, 72, 81 · Ch. 139",
+    "links": [
+      [
+        "Falco Grice",
+        "Friend",
+        4
+      ],
+      [
+        "Reiner Braun",
+        "Cousin",
+        4
+      ],
+      [
+        "Kaya",
+        "Friend",
+        4
+      ],
+      [
+        "Sasha Blouse",
+        "Killed in action",
+        4
+      ]
+    ],
+    "side": "Alliance"
+  },
+  {
+    "name": "Falco Grice",
+    "faction": "Warrior Unit",
+    "role": "Candidate",
+    "s": 4,
+    "intro": "An empathetic boy hopes to earn a Warrior’s place so that someone he loves can have a longer life.",
+    "skill": "Rescue and aerial reconnaissance",
+    "arc": "War for Paradis",
+    "story": "Zeke’s scream transforms Falco, who inherits the Jaw Titan from Porco. His winged form carries allies into the final battle.",
+    "status": "Alive after the Rumbling",
+    "source": "Ep. 60, 78 · Ch. 135, 139",
+    "links": [
+      [
+        "Gabi Braun",
+        "Love interest",
+        4
+      ],
+      [
+        "Colt Grice",
+        "Brother",
+        4
+      ],
+      [
+        "Porco Galliard",
+        "Jaw predecessor",
+        4
+      ],
+      [
+        "Reiner Braun",
+        "Mentor",
+        4
+      ]
+    ],
+    "side": "Alliance"
+  },
+  {
+    "name": "Pieck Finger",
+    "faction": "Warrior Unit",
+    "role": "Warrior",
+    "s": 3,
+    "intro": "An observant, understated soldier relies on close coordination with a team she knows well.",
+    "skill": "Reconnaissance and sustained operations",
+    "arc": "War for Paradis",
+    "story": "She tracks the Scouts at Shiganshina and counters Eren’s forces on Paradis. Repeated transformations later help keep the alliance alive.",
+    "status": "Alive at the peace mission",
+    "source": "Ep. 50, 66, 75 · Ch. 136, 139",
+    "links": [
+      [
+        "Porco Galliard",
+        "Teammate",
+        4
+      ],
+      [
+        "Zeke Yeager",
+        "War Chief",
+        4
+      ],
+      [
+        "Theo Magath",
+        "Commander",
+        4
+      ]
+    ],
+    "side": "Alliance"
+  },
+  {
+    "name": "Porco Galliard",
+    "faction": "Warrior Unit",
+    "role": "Warrior",
+    "s": 4,
+    "intro": "A proud combatant from Liberio measures himself against his older brother and the candidates who trained alongside them.",
+    "skill": "Fast close-range assaults",
+    "arc": "War for Paradis",
+    "story": "Memories from Marcel reveal why Reiner was chosen over him. Mortally wounded, Porco leaves the Jaw Titan to Falco.",
+    "status": "Deceased",
+    "source": "Ep. 60–62, 78",
+    "links": [
+      [
+        "Marcel Galliard",
+        "Brother",
+        4
+      ],
+      [
+        "Reiner Braun",
+        "Rival",
+        4
+      ],
+      [
+        "Ymir",
+        "Jaw predecessor",
+        4
+      ],
+      [
+        "Falco Grice",
+        "Jaw successor",
+        4
+      ]
+    ],
+    "side": "Marley"
+  },
+  {
+    "name": "Floch Forster",
+    "faction": "Yeagerists",
+    "role": "Officer",
+    "s": 3,
+    "intro": "A new Scout questions what courage means when survival seems impossible.",
+    "skill": "Organizing recruits and tactical pursuit",
+    "arc": "War for Paradis",
+    "story": "The survivor of Erwin’s charge becomes a militant supporter of Eren. His last attempt to ground the flying boat delays the alliance.",
+    "status": "Deceased",
+    "source": "Ep. 53–55, 86 · Ch. 132",
+    "links": [
+      [
+        "Erwin Smith",
+        "Commander",
+        3
+      ],
+      [
+        "Eren Yeager",
+        "Political ally",
+        4
+      ],
+      [
+        "Jean Kirstein",
+        "Opponent",
+        4
+      ]
+    ],
+    "side": "Yeagerists"
+  },
+  {
+    "name": "Kenny Ackerman",
+    "faction": "Military Police",
+    "role": "Captain",
+    "s": 3,
+    "intro": "A notorious figure from the Underground, Kenny is fascinated by the way power changes people.",
+    "skill": "Anti-personnel mobility gear and ambushes",
+    "arc": "Uprising",
+    "story": "His friendship with Uri drives his desire for the Founder. Mortally wounded, he hands Levi a serum instead of using it on himself.",
+    "status": "Deceased",
+    "source": "Ep. 38–39, 47",
+    "links": [
+      [
+        "Levi Ackerman",
+        "Nephew and pupil",
+        3
+      ],
+      [
+        "Uri Reiss",
+        "Friend",
+        3
+      ],
+      [
+        "Rod Reiss",
+        "Employer",
+        3
+      ]
+    ],
+    "side": "Royal government"
+  },
+  {
+    "name": "Marcel Galliard",
+    "faction": "Warrior Unit",
+    "role": "Warrior",
+    "s": 2,
+    "intro": "A protective older brother takes responsibility for the young team traveling to the island.",
+    "skill": "Leadership",
+    "arc": "Marley",
+    "story": "After manipulating the selection process to protect Porco, Marcel dies saving Reiner from a Titan.",
+    "status": "Deceased",
+    "source": "Ep. 35, 62, 78",
+    "links": [
+      [
+        "Porco Galliard",
+        "Brother",
+        4
+      ],
+      [
+        "Reiner Braun",
+        "Teammate",
+        4
+      ],
+      [
+        "Ymir",
+        "Jaw successor",
+        4
+      ]
+    ],
+    "side": "Marley"
+  },
+  {
+    "name": "Frieda Reiss",
+    "faction": "Reiss family",
+    "role": "Royal heir",
+    "s": 3,
+    "intro": "A kind visitor teaches a lonely child to read on a secluded estate.",
+    "skill": "Memory alteration",
+    "arc": "Uprising",
+    "story": "Frieda inherits her uncle’s power and his constraints. Grisha defeats her beneath the chapel.",
+    "status": "Deceased",
+    "source": "Ep. 43–44, 79",
+    "links": [
+      [
+        "Historia Reiss",
+        "Half-sister",
+        3
+      ],
+      [
+        "Uri Reiss",
+        "Founding predecessor",
+        3
+      ],
+      [
+        "Grisha Yeager",
+        "Founding successor",
+        3
+      ]
+    ],
+    "side": "Royal government"
+  },
+  {
+    "name": "Uri Reiss",
+    "faction": "Reiss family",
+    "role": "King",
+    "s": 3,
+    "intro": "A soft-spoken ruler hopes to build a sanctuary for his people.",
+    "skill": "Diplomacy",
+    "arc": "Uprising",
+    "story": "His unexpected apology disarms Kenny. Uri later passes the Founder to Frieda.",
+    "status": "Deceased",
+    "source": "Ep. 47",
+    "links": [
+      [
+        "Frieda Reiss",
+        "Founding successor",
+        3
+      ],
+      [
+        "Kenny Ackerman",
+        "Friend",
+        3
+      ],
+      [
+        "Rod Reiss",
+        "Brother",
+        3
+      ]
+    ],
+    "side": "Royal government"
+  },
+  {
+    "name": "Rod Reiss",
+    "faction": "Reiss family",
+    "role": "Patriarch",
+    "s": 3,
+    "intro": "A nobleman sees his family’s survival as inseparable from the future of the walls.",
+    "skill": "Political influence",
+    "arc": "Uprising",
+    "story": "When Historia refuses the serum, Rod takes it himself and becomes an enormous Titan that threatens Orvud.",
+    "status": "Deceased",
+    "source": "Ep. 44–46",
+    "links": [
+      [
+        "Historia Reiss",
+        "Daughter",
+        3
+      ],
+      [
+        "Frieda Reiss",
+        "Daughter",
+        3
+      ],
+      [
+        "Uri Reiss",
+        "Brother",
+        3
+      ]
+    ],
+    "side": "Royal government"
+  },
+  {
+    "name": "Eren Kruger",
+    "faction": "Restorationists",
+    "role": "Intelligence agent",
+    "s": 3,
+    "intro": "A reserved officer works within Marley’s security apparatus.",
+    "skill": "Undercover operations",
+    "arc": "Return to Shiganshina",
+    "story": "The Owl intervenes at the seawall and entrusts Grisha with the Attack Titan.",
+    "status": "Deceased",
+    "source": "Ep. 57–58",
+    "links": [
+      [
+        "Grisha Yeager",
+        "Attack successor",
+        3
+      ]
+    ],
+    "side": "Restorationists"
+  },
+  {
+    "name": "Tom Ksaver",
+    "faction": "Warrior Unit",
+    "role": "Researcher",
+    "s": 4,
+    "intro": "A scientist finds time between studies for games of catch with a lonely boy.",
+    "skill": "Titan biology",
+    "arc": "War for Paradis",
+    "story": "He shares research on the Founder with Zeke and passes on the Beast Titan.",
+    "status": "Deceased",
+    "source": "Ep. 74",
+    "links": [
+      [
+        "Zeke Yeager",
+        "Pupil and Beast successor",
+        4
+      ]
+    ],
+    "side": "Marley"
+  },
+  {
+    "name": "Lara Tybur",
+    "faction": "Tybur family",
+    "role": "Warrior",
+    "s": 4,
+    "intro": "A discreet member of an influential household lets her brother occupy the spotlight.",
+    "skill": "Constructing hardened weapons",
+    "arc": "Marley",
+    "story": "She fights Eren from beneath the streets of Liberio until he uses the Jaw Titan to crack her crystal.",
+    "status": "Deceased",
+    "source": "Ep. 65–66",
+    "links": [
+      [
+        "Willy Tybur",
+        "Brother",
+        4
+      ],
+      [
+        "Eren Yeager",
+        "War Hammer successor",
+        4
+      ]
+    ],
+    "side": "Marley"
+  },
+  {
+    "name": "Willy Tybur",
+    "faction": "Tybur family",
+    "role": "Diplomat",
+    "s": 4,
+    "intro": "An aristocrat with international connections has a talent for theatrical presentation.",
+    "skill": "Public speaking",
+    "arc": "Marley",
+    "story": "Willy stages a declaration of war in Liberio and dies when Eren attacks.",
+    "status": "Deceased",
+    "source": "Ep. 63–65",
+    "links": [
+      [
+        "Lara Tybur",
+        "Sister",
+        4
+      ],
+      [
+        "Theo Magath",
+        "Political ally",
+        4
+      ]
+    ],
+    "side": "Marley"
+  },
+  {
+    "name": "Marco Bott",
+    "faction": "104th Cadet Corps",
+    "role": "Cadet",
+    "s": 1,
+    "intro": "An idealistic student hopes to serve the king. He notices leadership qualities in unlikely classmates.",
+    "skill": "Mediation",
+    "arc": "Battle of Trost",
+    "story": "After overhearing two Warriors, Marco is left defenseless. His death changes Jean’s career plans.",
+    "status": "Deceased",
+    "source": "Ep. 16, 52",
+    "links": [
+      [
+        "Jean Kirstein",
+        "Friend",
+        1
+      ],
+      [
+        "Reiner Braun",
+        "Captive of",
+        3
+      ]
+    ],
+    "side": "Paradis"
+  },
+  {
+    "name": "Petra Ral",
+    "faction": "Survey Corps",
+    "role": "Scout",
+    "s": 1,
+    "intro": "An experienced Scout welcomes a nervous newcomer to Levi’s squad.",
+    "skill": "Coordinated strikes",
+    "arc": "Female Titan",
+    "story": "She helps blind the Female Titan in the forest, but the enemy quickly restores one eye and kills her.",
+    "status": "Deceased",
+    "source": "Ep. 15, 21",
+    "links": [
+      [
+        "Levi Ackerman",
+        "Captain",
+        1
+      ],
+      [
+        "Eren Yeager",
+        "Squad member",
+        1
+      ]
+    ],
+    "side": "Paradis"
+  },
+  {
+    "name": "Moblit Berner",
+    "faction": "Survey Corps",
+    "role": "Deputy",
+    "s": 1,
+    "intro": "Hange’s attentive assistant balances curiosity with caution.",
+    "skill": "Research documentation",
+    "arc": "Return to Shiganshina",
+    "story": "He pushes Hange into cover during the Colossal Titan’s explosion and dies in the blast.",
+    "status": "Deceased",
+    "source": "Ep. 15, 55",
+    "links": [
+      [
+        "Hange Zoe",
+        "Squad leader",
+        2
+      ]
+    ],
+    "side": "Paradis"
+  },
+  {
+    "name": "Keith Shadis",
+    "faction": "104th Cadet Corps",
+    "role": "Instructor",
+    "s": 1,
+    "intro": "A severe instructor puts new recruits under pressure to test their resolve.",
+    "skill": "Military training",
+    "arc": "War for Paradis",
+    "story": "Once commander of the Scouts, Keith ultimately teams up with Magath to destroy a pursuing warship.",
+    "status": "Deceased",
+    "source": "Ep. 3, 48, 86",
+    "links": [
+      [
+        "Erwin Smith",
+        "Successor",
+        3
+      ],
+      [
+        "Theo Magath",
+        "Ally",
+        4
+      ],
+      [
+        "Eren Yeager",
+        "Student",
+        1
+      ]
+    ],
+    "side": "Alliance"
+  },
+  {
+    "name": "Theo Magath",
+    "faction": "Marleyan military",
+    "role": "General",
+    "s": 4,
+    "intro": "A demanding officer trains children for a war that weighs heavily on him.",
+    "skill": "Artillery and command",
+    "arc": "War for Paradis",
+    "story": "He reconciles with former enemies and stays behind with Keith to prevent pursuit of the alliance.",
+    "status": "Deceased",
+    "source": "Ep. 60, 84, 86",
+    "links": [
+      [
+        "Keith Shadis",
+        "Ally",
+        4
+      ],
+      [
+        "Gabi Braun",
+        "Student",
+        4
+      ]
+    ],
+    "side": "Alliance"
+  },
+  {
+    "name": "Colt Grice",
+    "faction": "Warrior Unit",
+    "role": "Candidate",
+    "s": 4,
+    "intro": "An older candidate keeps watch over his little brother at the front.",
+    "skill": "Infantry tactics",
+    "arc": "War for Paradis",
+    "story": "He pleads with Zeke to wait and stays beside Falco even as the transformation kills him.",
+    "status": "Deceased",
+    "source": "Ep. 60, 78",
+    "links": [
+      [
+        "Falco Grice",
+        "Brother",
+        4
+      ],
+      [
+        "Zeke Yeager",
+        "War Chief",
+        4
+      ]
+    ],
+    "side": "Marley"
+  },
+  {
+    "name": "Carla Yeager",
+    "faction": "Civilians",
+    "role": "Parent",
+    "s": 1,
+    "intro": "A mother in Shiganshina worries about her son’s dreams of joining the Scouts.",
+    "skill": "Caregiving",
+    "arc": "Fall of Shiganshina",
+    "story": "Trapped under her house, Carla asks Hannes to carry the children to safety. Her death haunts Eren.",
+    "status": "Deceased",
+    "source": "Ep. 1, 48",
+    "links": [
+      [
+        "Eren Yeager",
+        "Son",
+        1
+      ],
+      [
+        "Grisha Yeager",
+        "Husband",
+        1
+      ],
+      [
+        "Hannes",
+        "Family friend",
+        1
+      ]
+    ],
+    "side": "Paradis"
+  },
+  {
+    "name": "Dina Fritz",
+    "faction": "Restorationists",
+    "role": "Restorationist",
+    "s": 1,
+    "intro": "An Eldian woman carries a family history kept secret for generations.",
+    "skill": "Historical knowledge",
+    "arc": "Return to Shiganshina",
+    "story": "Exiled as a Pure Titan, she kills Carla. Later contact with Eren briefly activates the Founder.",
+    "status": "Deceased",
+    "source": "Ep. 1, 37, 57–58",
+    "links": [
+      [
+        "Grisha Yeager",
+        "Husband",
+        3
+      ],
+      [
+        "Zeke Yeager",
+        "Son",
+        3
+      ]
+    ],
+    "side": "Restorationists"
+  },
+  {
+    "name": "Hannes",
+    "faction": "Garrison Regiment",
+    "role": "Soldier",
+    "s": 1,
+    "intro": "A friendly guard knows the Yeager family well and takes a relaxed approach to patrols.",
+    "skill": "Civilian evacuation",
+    "arc": "Clash of the Titans",
+    "story": "He saves two children during the breach. Facing the same Titan years later, he dies defending them.",
+    "status": "Deceased",
+    "source": "Ep. 1, 37",
+    "links": [
+      [
+        "Carla Yeager",
+        "Friend",
+        1
+      ],
+      [
+        "Eren Yeager",
+        "Rescued child",
+        1
+      ]
+    ],
+    "side": "Paradis"
+  },
+  {
+    "name": "Dot Pixis",
+    "faction": "Garrison Regiment",
+    "role": "Commander",
+    "s": 1,
+    "intro": "The eccentric commander of the southern territories listens carefully to unconventional ideas.",
+    "skill": "Crisis leadership",
+    "arc": "Battle of Trost",
+    "story": "He backs the plan to seal Trost. Years later Zeke’s scream turns him into a Titan and Armin kills him.",
+    "status": "Deceased",
+    "source": "Ep. 10–13, 81",
+    "links": [
+      [
+        "Armin Arlert",
+        "Strategic ally",
+        1
+      ],
+      [
+        "Erwin Smith",
+        "Political ally",
+        3
+      ]
+    ],
+    "side": "Paradis"
+  },
+  {
+    "name": "Kaya",
+    "faction": "Civilians",
+    "role": "Civilian",
+    "s": 2,
+    "intro": "A child from a rural village remembers the bravery of a stranger.",
+    "skill": "Local knowledge",
+    "arc": "Marley",
+    "story": "Taken in by the Blouse family, Kaya confronts Gabi over Sasha’s death before ultimately protecting her.",
+    "status": "Alive after the Rumbling",
+    "source": "Ep. 27, 70, 72, 81 · Ch. 139",
+    "links": [
+      [
+        "Sasha Blouse",
+        "Rescuer",
+        2
+      ],
+      [
+        "Gabi Braun",
+        "Friend",
+        4
+      ]
+    ],
+    "side": "Paradis"
+  },
+  {
+    "name": "Niccolo",
+    "faction": "Marleyan military",
+    "role": "Cook",
+    "s": 4,
+    "intro": "A cook far from home takes great pride in his food.",
+    "skill": "Cooking",
+    "arc": "Marley",
+    "story": "Sasha’s appreciation changes how he sees the islanders. A confrontation at his restaurant exposes the tainted wine.",
+    "status": "Alive after the Rumbling",
+    "source": "Ep. 68, 72 · Ch. 139",
+    "links": [
+      [
+        "Sasha Blouse",
+        "Close friend",
+        4
+      ],
+      [
+        "Kaya",
+        "Family friend",
+        4
+      ]
+    ],
+    "side": "Independent"
+  }
+]
