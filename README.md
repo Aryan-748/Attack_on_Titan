@@ -16,3 +16,6 @@ npm run build
 ```
 
 See PROJECT_STATE.md, TASKS.md, ARCHITECTURE.md, STORYBOARD.md, ASSET_MANIFEST.md, CONTENT_INVENTORY.md and TEST_REPORT.md for continuity. Artwork pending permission is clearly identified; no licensed anime assets were assumed. This project uses no paid service or runtime API.
+
+## Live release
+https://the-paths-archive.vercel.app/ — public Vercel Hobby deployment. Source delivery succeeded after the Git-based Vercel import returned a Git metadata error. For automatic updates, connect Aryan-748/Attack_on_Titan under Vercel Project Settings → Git.

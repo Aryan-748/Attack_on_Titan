@@ -11,4 +11,5 @@
 - [ ] Replace marked placeholders with confirmed licensed actual anime imagery and cinematic composites
 - [ ] Extend and independently verify canon inventory and detailed media metadata
 - [ ] Full automated mobile/touch, reduced-motion, loading performance and screen-reader testing
-- [ ] Verify public production delivery and connected automatic GitHub deployments
+- [x] Verify public production delivery
+- [ ] Connect GitHub repository in Vercel settings for automatic deployments

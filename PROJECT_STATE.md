@@ -16,3 +16,9 @@ Implemented first functional release of The Paths Archive. TypeScript/Vite app w
 2. Canon records represent a substantial initial inventory but are not exhaustive. Secondary-source heights should be checked against official guidebook editions. Unknown gigantic Founder dimensions remain unspecified. Add additional supporting characters, precise episode references and full theme and voice cast indexes. The simplified schematic map is not to scale.
 3. Expand biographies, per-season character appearances, manga-specific distinctions, inheritance sequences with unknown holders, and richer lore. Season selector is content-level protection, not security; client data remains bundled and gradual arc spoilers may require finer tagging.
 4. Continue device and accessibility QA. 360-degree models and actual skeletal/character rigs are deferred because no licensed rigged models were verified. No paid services enabled.
+
+## Verified production release
+- Public URL: https://the-paths-archive.vercel.app/
+- Production code commit: d4909d9a951db89cb6d02fde440f3a4419fe7fca
+- Vercel deployment: dpl_2aDkPB1ihqhK1z7YRQYmaTegsauy (READY).
+- Hosted on verified Hobby plan. A Git-based build returned git_info_fail; a source-file deployment using Vercel's upload and deployment APIs succeeded. Source is committed to the existing public GitHub repository. Connect the repository in Vercel Project Settings → Git for automatic redeployment. Until then use source-file deployments or link through the Vercel dashboard.
