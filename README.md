@@ -3,3 +3,16 @@ Cinematic and interactive Attack on Titan encyclopedia
 
 ## The Paths Archive
 Unofficial fan project. Run npm ci and npm run dev on Node 22+. Build with npm run build. Serve dist at the domain root with SPA fallback to index.html. No keys, database or account required.
+
+## Features
+Reversible eight-scene GSAP/Canvas introduction, proportional Nine-Titan exhibition, character dossiers, Titan inheritance, world map, timelines, anime and manga index, lore and factions, global search, comparison, relationship network, quiz, bookmarks, season spoiler control and local progress.
+
+```bash
+npm ci
+npm run typecheck
+node scripts/validate-content.mjs
+npm run dev
+npm run build
+```
+
+See PROJECT_STATE.md, TASKS.md, ARCHITECTURE.md, STORYBOARD.md, ASSET_MANIFEST.md, CONTENT_INVENTORY.md and TEST_REPORT.md for continuity. Artwork pending permission is clearly identified; no licensed anime assets were assumed. This project uses no paid service or runtime API.

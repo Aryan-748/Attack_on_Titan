@@ -1,0 +1,16 @@
+# Test report · 18 December 2026
+## Executed
+- Vite production build passed. Static entry generation created 89 routes.
+- TypeScript strict no-emit check passed.
+- Data validation passed with the inventory counts recorded in CONTENT_INVENTORY.md.
+- Actual connected Chromium/Playwright browser preview at desktop: opening page, scroll chapter jump to Freedom and return to The Walls; inspected rendered screenshots.
+- Titan exhibition measured rendered SVG heights after fix: Colossal 398 px, 15 m forms 99.5 px (4:1); Cart 26.53 px, Jaw 33.16 px, Founding 86.22 px, Female 92.86 px, Beast 112.77 px. Selected Attack Titan dossier opens; Escape closes and focus returns to the selected Titan.
+- Global fuzzy search for Mikasa reached her dossier; bookmark changed to Saved and persisted across rerender; Season 1 removed later status/affiliations.
+- Map Shiganshina selection rendered the location record and zoomed the scene. Timeline era select showed four beyond-walls events; first disclosure expanded.
+- Anime search Trost returned nine matches; checked progress persisted on reload. Manga rendered 139 entries. Inheritance mode showed three known Attack Titan inheritors.
+- Compared Colossal vs Jaw; record showed 60 m vs 5 m. Quiz accepted Shiganshina as correct and advanced.
+- Visually inspected 390px nested browser viewport: home, archive, scale; selected Cart Titan. Adjusted mobile header and scale sizing after inspection.
+- Inspected screenshots and corrected the height SVG constraint, expanding panel timing, overlapping map labels and mobile header.
+
+## Limitations
+Local headless Playwright binary unavailable: installed wrapper points to a missing Chromium binary; free Playwright CDN browser installation failed. Included smoke script for a normal Playwright/Chromium installation. Browser UI tests were performed via the connected browser instead. A later local preview navigation was interrupted by browser client policy after major flows had been exercised; no full automated matrix, true touch-device run, reduced-motion emulation, all-link crawl, or Lighthouse FPS audit is claimed. Final changes have passed typecheck/build/content checks. No full regression run was claimed after final content/filter/graph refinements.

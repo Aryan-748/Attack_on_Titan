@@ -1,0 +1,14 @@
+# Development checklist
+- [x] Inspect repository and analyze reference
+- [x] Storyboard and GSAP/Canvas architecture
+- [x] Original environment art and visual system
+- [x] Functional scroll prototype and eight-stop environmental intro
+- [x] Titan scale and dossier panel with neutral measured illustrations
+- [x] Character and Titan indexes plus profiles
+- [x] World, timeline, lore, factions, relationships, comparison, global search, bookmarks, quiz and media tracker
+- [x] Content validation, TypeScript check and production build
+- [x] Browser preview QA of major flows, desktop and 390px iframe
+- [ ] Replace marked placeholders with confirmed licensed actual anime imagery and cinematic composites
+- [ ] Extend and independently verify canon inventory and detailed media metadata
+- [ ] Full automated mobile/touch, reduced-motion, loading performance and screen-reader testing
+- [ ] Verify public production delivery and connected automatic GitHub deployments

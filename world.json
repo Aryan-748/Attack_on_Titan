@@ -2,7 +2,7 @@
   "locations": [
     {
       "name": "Paradis Island",
-      "s": 1,
+      "s": 3,
       "x": 70,
       "y": 43,
       "intro": "Island containing the walled territories; its isolation shapes the early story.",
@@ -252,7 +252,7 @@
     },
     {
       "name": "Coordinate",
-      "s": 2,
+      "s": 3,
       "kind": "Canon",
       "intro": "The central point of the Paths, associated with the Founding Titan's authority over other Titans.",
       "source": "Ep. 37",

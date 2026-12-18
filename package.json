@@ -1,15 +1,15 @@
 {
-  "name": "paths",
+  "name": "the-paths-archive",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Unofficial cinematic Attack on Titan fan archive",
   "scripts": {
     "build": "vite build && node scripts/static-routes.mjs",
-    "dev": "vite"
+    "dev": "vite",
+    "typecheck": "tsc --noEmit"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "UNLICENSED",
   "type": "module",
   "dependencies": {
     "@fontsource/anton": "^5.3.1",
@@ -18,5 +18,9 @@
     "fuse.js": "^7.5.0",
     "gsap": "^3.15.1",
     "vite": "^6.4.6"
-  }
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "private": true
 }
