@@ -17,3 +17,11 @@ Local headless Playwright binary unavailable: installed wrapper points to a miss
 
 ## Production verification
 Vercel deployment dpl_2aDkPB1ihqhK1z7YRQYmaTegsauy returned READY, with https://the-paths-archive.vercel.app/ as a production alias. Public HTTP fetches returned 200 for the homepage, Titan scale deep link, Eren profile deep link and the wall WebP image. In connected Chromium, the public homepage rendered the original city artwork, chapter jump rendered the Paths artwork, archive entry led to the scale, and Attack Titan selection opened its full dossier. Captured and inspected production screenshots. The browser console showed extension metadata errors, with no site-origin error surfaced in the checked output. Source code was unchanged from the reviewed production commit.
+
+## Immersive upgrade tests
+- TypeScript strict check and Vite production build passed with 93 generated deep links. Dynamic Three.js chunk (~171 KB gzipped) is loaded only on user entry; initial JS ~109 KB gzipped. Build reports a large lazy chunk warning, retained for on-demand 3D.
+- Connected desktop Chromium preview: visually verified aligned door leaves on original gate backdrop, clicked gate, confirmed six-room archive; key unlock opened basement; opened journal, verified second page “The Restorationists” and reversible document/door close. During testing early clicks on moving elements were occasionally missed; changed panel/button motion to be stable while opening.
+- Eren had 8 stages with All Seasons, selection changed to Ocean discovery; Season 1 showed 5 stages and removed late-stage titles. 
+- Verified 2D 60m/15m ratio = 398/99.5 = 4 exactly, all nine bars, Attack Titan details opened and closed. Browser WebGL unavailable and chamber displayed an explicit fallback; no actual GLB was uploaded and real 3D render not verified.
+- Prologue Lenis chapter navigation Walls → Eye → Walls succeeded; Paths landing loads personal, inheritance and lore links.
+- Browser automation captured extension-origin errors; no application runtime exception identified in exercised flows. Local Chromium wrapper points to missing executable, so the rewritten tests/smoke.py is supplied but cannot be executed here. No claim of a complete automated mobile, reduced motion, WebGL hardware, regression or FPS audit.

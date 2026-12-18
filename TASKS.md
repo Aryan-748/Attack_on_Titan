@@ -13,3 +13,16 @@
 - [ ] Full automated mobile/touch, reduced-motion, loading performance and screen-reader testing
 - [x] Verify public production delivery
 - [ ] Connect GitHub repository in Vercel settings for automatic deployments
+
+## Immersive upgrade
+- [x] Audit existing source and maintain rollback branch
+- [x] Integrate Lenis and optimize prologue Canvas/ScrollTrigger; gate entrance with skip
+- [x] Thematic archive rooms, Paths landing, map and graph visual refinements
+- [x] Character-stage interaction and spoiler filtering for all dossiers; detailed major timelines
+- [x] Asset registry/validation; lazy Three.js GLB/glTF loading and calibrated scale camera controller
+- [x] Basement door and six artifact experiences, book pages and spoiler protection
+- [x] Separate gigantic Founder dossier and 2D non-WebGL fallback
+- [ ] Install legally usable actual anime images and all nine accurate GLBs; verify permissions first
+- [ ] Install Founder GLBs and test actual meshes, textures, rig/idle, 360° rotation on hardware
+- [ ] Expand minor-character life stages and verify canon references page by page
+- [ ] Full mobile/reduced-motion/hardware WebGL regression and performance audit

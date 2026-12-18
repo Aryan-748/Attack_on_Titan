@@ -22,3 +22,13 @@ Implemented first functional release of The Paths Archive. TypeScript/Vite app w
 - Production code commit: d4909d9a951db89cb6d02fde440f3a4419fe7fca
 - Vercel deployment: dpl_2aDkPB1ihqhK1z7YRQYmaTegsauy (READY).
 - Hosted on verified Hobby plan. A Git-based build returned git_info_fail; a source-file deployment using Vercel's upload and deployment APIs succeeded. Source is committed to the existing public GitHub repository. Connect the repository in Vercel Project Settings → Git for automatic redeployment. Until then use source-file deployments or link through the Vercel dashboard.
+
+## Immersive upgrade milestone (18 December 2026)
+- Preserved Vite/TypeScript SPA and original routes/inventory. Rollback checkpoint branch: checkpoint/before-immersive-upgrade-20261218 (2d265645e44033f2da6b42d082e3fbcc137b1b1a).
+- Lenis+GSAP single scroll clock, guarded nested pan/scroll surfaces; gated prologue remains at /intro; homepage becomes animated hinged entrance with skip links.
+- Six contextual room cards, Paths landing, updated map/graph theming, archive stamp; original search/bookmarks/lore/map/timeline/media/comparison/factions/quiz settings preserved.
+- 43 character dossier pages have filtered stage selection. Twenty major characters receive handcrafted stage-specific details, remaining records use initial/later archive record entries. Artwork registry is intentionally empty pending rights; environment paintings and outfit details replace initials.
+- Three.js lazy loaded camera chamber, shared calibrated ground plane, rotation, zoom, focus and reset, dimming, GLTFLoader with bounds scaling, asset error handling, 2D measurement-bar alternative. No real Titan mesh is installed; no WebGL render verification in the available browser. Founder separate text exhibit; no false gigantic measurements.
+- Basement interactive key, lock, door, interior environment and six inspectable artifacts, book close/reopen and page navigation, references, Season 3 sealing. The actual family photograph is absent pending authorization; artifact UI explains it without reproducing it.
+- User-authorized free-service-only development. New original environment assets compressed to ~203 KB total. Vercel Hobby existing project remains target. No paid plugin generation.
+- Pending: obtain confirmed artwork and models, verify all stage references against primary material, improve secondary-character timeline detail, run hardware WebGL tests, complete per-device performance and accessibility checks. See ASSET_MANIFEST.md.
